@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://w3.org" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Odle Oracle | Odle Middle School News</title>
+  <style>
+    :root {
+      --navy: #0f2342;
+      --gold: #eab308;
+      --light-bg: #f4f6f9;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--light-bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem 1.5rem;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    header h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 3rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 0.25rem;
+    }
+
+    .tagline {
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    .meta-bar {
+      background-color: #091529;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      padding: 0.5rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      max-width: 1100px;
+      margin: 1rem auto 0;
+      border-radius: 4px;
+    }
+
+    .ticker-wrap {
+      background-color: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #ca8a04;
+    }
+
+    .ticker-content {
+      display: inline-block;
+      padding-left: 100%;
+      animation: ticker 22s linear infinite;
+    }
+
+    .ticker-wrap:hover .ticker-content {
+      animation-play-state: paused;
+    }
+
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    nav {
+      background-color: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0.75rem 1rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      color: #b45309;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+      header h1 {
+        font-size: 2.1rem;
+      }
+    }
+
+    .articles {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    article {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.75rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .category-badge {
+      display: inline-block;
+      background-color: var(--navy);
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    article h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 1.75rem;
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 0.5rem;
+    }
+
+    .byline {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.75rem;
+    }
+
+    article p {
+      margin-bottom: 1rem;
+    }
+
+    details {
+      margin-top: 1rem;
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 0.75rem 1rem;
+    }
+
+    summary {
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: "+ ";
+      color: #b45309;
+      font-weight: 900;
+    }
+
+    details[open] summary::before {
+      content: "- ";
+    }
+
+    details[open] summary {
+      margin-bottom: 0.75rem;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 0.5rem;
+    }
+
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .widget {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .widget h3 {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: var(--navy);
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+    }
+
+    .stat-box {
+      background-color: var(--navy);
+      color: white;
+      padding: 1rem;
+      border-radius: 6px;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.1;
+    }
+
+    .widget ul {
+      list-style-position: inside;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.95rem;
+    }
+
+    .poll-option {
+      margin-bottom: 0.75rem;
+    }
+
+    .poll-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .bar-bg {
+      background-color: #e2e8f0;
+      height: 10px;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      background-color: var(--navy);
+      height: 100%;
+    }
+
+    footer {
+      background-color: var(--navy);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="tagline">Bellevue, Washington &#8226; Independent Student Press</div>
+    <h1>The Odle Oracle</h1>
+    <div class="meta-bar">
+      <span>Vol. 42, Issue 9</span>
+      <span>Wednesday, December 2, 2026</span>
+      <span>100% Pure XHTML &#38; CSS (Zero JS)</span>
+    </div>
+  </header>
+
+  <div class="ticker-wrap">
+    <div class="ticker-content">
+      BREAKING: Ishaan spotted in tropical sunglasses while on mystery vacation &#8226; Synergy servers reportedly confused by 20 students holding 4.1 unweighted GPAs &#8226; Mr. Scott lets 4th period listen to lo-fi beats during lab cleanup &#8226; Cafeteria spicy chicken sandwiches sell out in 4 minutes flat.
+    </div>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="#grades">Academics</a></li>
+      <li><a href="#ishaan">Campus Life</a></li>
+      <li><a href="#mr-scott">Faculty Spotlight</a></li>
+      <li><a href="#sidebar">Quick Stats</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="articles">
+
+      <article id="grades">
+        <span class="category-badge">Academics &#38; Tech</span>
+        <h2>District Glitch or Pure Genius? Roughly 20 Odle Students Now Hold Official 4.1 Unweighted GPAs</h2>
+        <div class="byline">By Maya Lin, Senior Editor &#8226; 3 min read</div>
+        <p>
+          Guidance counselors and math teachers are scratching their heads this week after Quarter 1 transcripts updated on Synergy, revealing that approximately 20 Odle Middle School students currently possess an official <strong>4.1 unweighted GPA</strong>—a number widely considered mathematically impossible on a standard 4.0 scale.
+        </p>
+        <p>
+          Unlike high school AP classes that offer weighted bumps, middle school grades cap out at an A (4.0). However, students checking their portals Tuesday morning noticed the extra tenth of a point proudly displayed at the top of their gradebooks.
+        </p>
+        <details>
+          <summary>Read the full investigation</summary>
+          <p>
+            According to anonymous sources in the computer lab, the anomaly may have been triggered when someone turned in an extra-credit worksheet worth 105% in Algebra, causing the grading algorithm to panic and invent a new tier of academic excellence.
+          </p>
+          <p>
+            "I don't even know what a 4.1 unweighted means, I just know I'm printing it out and taping it to my fridge before IT fixes it," said one 8th grader who asked to remain unnamed so their grade wouldn't get audited. Until the district pushes a patch, Odle officially boasts the highest-achieving middle schoolers in the Pacific Northwest.
+          </p>
+        </details>
+      </article>
+
+      <article id="ishaan">
+        <span class="category-badge">Campus Mystery</span>
+        <h2>Where in the World is Ishaan? Hallways Quiet as Legend Departs on Mid-Semester Vacation</h2>
+        <div class="byline">By Leo Vance, Hallway Correspondent &#8226; 2 min read</div>
+        <p>
+          Panic briefly rippled through 3rd period lunch tables this week after students realized a glaring absence at the corner table: <strong>Ishaan is officially on vacation</strong>.
+        </p>
+        <p>
+          While most students wait until Winter Break to pack their bags, Ishaan boldly bypassed the standard school calendar, leaving behind empty locker space, unassigned group project roles, and dozens of unanswered Discord messages.
+        </p>
+        <details>
+          <summary>See rumors &#38; sightings</summary>
+          <p>
+            Unverified sightings place Ishaan anywhere from a beach resort in Hawaii to a VIP lounge eating unlimited buffet waffles while the rest of Odle endures rainy Wednesday morning PE runs.
+          </p>
+          <p>
