@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1950" preserveAspectRatio="xMidYMin meet" width="100%" height="100%">
   <defs>
     <!-- Styles & Fonts -->
     <style>
@@ -7,7 +7,6 @@
       .bg { fill: #fff9f5; }
       .header-bg { fill: url(#sunsetGrad); }
       .card-bg { fill: #ffffff; filter: drop-shadow(0px 8px 16px rgba(43, 43, 69, 0.08)); }
-      .breaking-bg { fill: linear-gradient(135deg, #fff5f5, #ffffff); stroke: #e63946; stroke-width: 2; }
       
       .title { font-family: 'Playfair Display', serif; font-weight: 700; fill: #ffffff; font-size: 48px; }
       .subtitle { font-family: 'Inter', sans-serif; fill: #ffffff; font-size: 18px; opacity: 0.9; }
@@ -15,7 +14,7 @@
       
       .card-title { font-family: 'Playfair Display', serif; font-weight: 700; fill: #2b2b45; font-size: 24px; }
       .card-text { font-family: 'Inter', sans-serif; fill: #333333; font-size: 15px; line-height: 1.6; }
-      .quote-text { font-family: 'Inter', sans-serif; font-style: italic; fill: #555555; font-size: 14px; }
+      .quote-text { font-family: 'Inter', sans-serif; font-style: italic; fill: #444444; font-size: 14px; }
       
       .sidebar-title { font-family: 'Inter', sans-serif; font-weight: 800; fill: #2b2b45; font-size: 18px; }
       
@@ -29,26 +28,23 @@
     <linearGradient id="sunsetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#2b2b45" />
       <stop offset="50%" stop-color="#ff6b35" />
-      <stop offset="100% " stop-color="#ffbc42" />
+      <stop offset="100%" stop-color="#ffbc42" />
     </linearGradient>
-
-    <!-- Card Clip Paths for rounded corners -->
-    <clipPath id="cardClip"><rect width="100%" height="100%" rx="16" ry="16"/></clipPath>
   </defs>
 
   <!-- Background -->
-  <rect class="bg" width="1200" height="1800" />
+  <rect class="bg" width="1200" height="1950" />
 
   <!-- HEADER -->
   <g>
-    <rect class="header-bg" width="1200" height="220" />
-    <text x="600" y="90" text-anchor="middle" class="title">⚡ The Odle Chronicle</text>
-    <text x="600" y="130" text-anchor="middle" class="subtitle">Unbiased, wildly exaggerated, and fully contained inside a single SVG.</text>
+    <rect class="header-bg" width="1200" height="230" />
+    <text x="600" y="85" text-anchor="middle" class="title">⚡ The Odle Chronicle</text>
+    <text x="600" y="125" text-anchor="middle" class="subtitle">Brought to you by 6th grader Aarav Kasula (live from 1st period Mr. Scott).</text>
     
     <!-- Date Badge -->
-    <g transform="translate(500, 150)">
-      <rect width="200" height="36" rx="18" fill="#ffbc42" />
-      <text x="100" y="23" text-anchor="middle" class="badge-text">📅 Friday, Mar 20, 2026</text>
+    <g transform="translate(480, 155)">
+      <rect width="240" height="36" rx="18" fill="#ffbc42" />
+      <text x="120" y="23" text-anchor="middle" class="badge-text">📅 Fall 2026 Edition</text>
     </g>
   </g>
 
@@ -57,63 +53,71 @@
 
     <!-- ================= COLUMN 1: MAIN NEWS ================= -->
     
-    <!-- BREAKING NEWS: ISHAAN -->
+    <!-- BREAKING NEWS: ISHAAN'S WEDDING FLEX -->
     <g transform="translate(0, 0)">
-      <rect class="card-bg" width="700" height="340" rx="16" stroke="#e63946" stroke-width="3" />
-      <!-- Accent bar -->
+      <rect class="card-bg" width="700" height="420" rx="16" stroke="#e63946" stroke-width="3" />
       <path d="M 16 0 L 684 0 Q 700 0 700 16 L 700 12 L 0 12 L 0 16 Q 0 0 16 0 Z" fill="#e63946" />
       
       <g transform="translate(30, 40)">
-        <text class="card-title" y="0">🚨 BREAKING: Ishaan On Vacation Again</text>
+        <text class="card-title" y="0">🚨 BREAKING: Ishaan's 3-Month India Wedding Flex</text>
         <text class="card-text" y="35">
-          <tspan x="0" dy="0">BELLEVUE — Hallways feel suspiciously quiet this week as</tspan>
-          <tspan x="0" dy="24">administration confirmed Ishaan is, once again, on vacation.</tspan>
-          <tspan x="0" dy="24">Rumors span from "competing in an underground international</tspan>
-          <tspan x="0" dy="24">Beyblade tournament in Tokyo" to "just sleeping in because</tspan>
-          <tspan x="0" dy="24">it's Thursday."</tspan>
-          <tspan x="0" dy="32" fill="#666" font-weight="600">Teachers report staring blankly at his empty desk, wondering who</tspan>
-          <tspan x="0" dy="22" fill="#666" font-weight="600">is going to randomly ask if quantum algebra applies to lunch.</tspan>
+          <tspan x="0" dy="0">BELLEVUE / INDIA — Odle hallways are missing a vital presence as 6th</tspan>
+          <tspan x="0" dy="24">grader Ishaan is currently stationed in India for a 3-month wedding trip.</tspan>
+          <tspan x="0" dy="24">Rather than resting, he has actively chosen to psychological-warfare</tspan>
+          <tspan x="0" dy="24">taunt his friends via Outlook email.</tspan>
+        </text>
+
+        <!-- Outlook Email Box -->
+        <g transform="translate(0, 145)">
+          <rect width="640" height="150" rx="8" fill="#f8f9fa" stroke="#ccd5ae" stroke-width="1"/>
+          <path d="M 0 0 L 640 0 L 640 30 L 0 30 Z" fill="#e9ecef" rx="8"/>
+          <text x="15" y="20" font-family="Inter" font-size="12" font-weight="bold" fill="#495057">✉️ Outlook Email from Ishaan to the Boys</text>
+          
+          <text x="15" y="52" font-family="Inter" font-size="13" font-style="italic" fill="#333">
+            <tspan x="15" dy="0">"Hello! How's it going my aura farming broski's! I've been having fun on</tspan>
+            <tspan x="15" dy="20">this trip. But I do miss those days where we all just yap. Excited to see</tspan>
+            <tspan x="15" dy="20">you all after December! You all better be bored without me while I am</tspan>
+            <tspan x="15" dy="20">having the time of my life :) ... JK hope you all are having fun!"</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+
+    <!-- TEACHER FEATURE: MR. SCOTT & ONENOTE -->
+    <g transform="translate(0, 445)">
+      <rect class="card-bg" width="700" height="340" rx="16" />
+      <path d="M 16 0 L 684 0 Q 700 0 700 16 L 700 10 L 0 10 L 0 16 Q 0 0 16 0 Z" fill="#2b2b45" />
+      
+      <g transform="translate(30, 40)">
+        <text class="card-title" y="0">🧪 Mr. Scott's Anti-Stimulation OneNote Experiment</text>
+        <text class="card-text" y="35">
+          <tspan x="0" dy="0">In 1st period science, things are operating a bit differently. Mr. Scott,</tspan>
+          <tspan x="0" dy="24">observing that modern 6th graders are "stimulated way too much," has</tspan>
+          <tspan x="0" dy="24">diagnosed a crisis: doing nothing has officially become boring.</tspan>
+          <tspan x="0" dy="32" font-weight="600" fill="#ff6b35">His solution? Letting students just sit there on OneNote.</tspan>
+          <tspan x="0" dy="24" font-style="italic">"Kids don't know how to just exist anymore," Mr. Scott muttered, gazing</tspan>
+          <tspan x="0" dy="20" font-style="italic">tranquilously into the digital void of an empty OneNote notebook page.</tspan>
         </text>
       </g>
     </g>
 
     <!-- ACADEMIC MYSTERY: 4.1 GPA -->
-    <g transform="translate(0, 370)">
-      <rect class="card-bg" width="700" height="370" rx="16" />
+    <g transform="translate(0, 810)">
+      <rect class="card-bg" width="700" height="260" rx="16" />
       <path d="M 16 0 L 684 0 Q 700 0 700 16 L 700 10 L 0 10 L 0 16 Q 0 0 16 0 Z" fill="#ff6b35" />
       
       <g transform="translate(30, 40)">
-        <text class="card-title" y="0">📚 The 4.1 Unweighted GPA Mystery</text>
+        <text class="card-title" y="0">📚 The 4.1 Unweighted GPA Anomaly</text>
         <text class="card-text" y="35">
-          <tspan x="0" dy="0">In a discovery defying academic physics, math department records</tspan>
-          <tspan x="0" dy="24">show exactly 20 students achieved a 4.1 unweighted GPA.</tspan>
-          <tspan x="0" dy="32" font-style="italic">"We don't even know how this is mathematically possible without</tspan>
-          <tspan x="0" dy="22" font-style="italic">curving P.E.," said one exhausted counselor.</tspan>
+          <tspan x="0" dy="0">Administration is launching an investigation after exactly 20 students</tspan>
+          <tspan x="0" dy="24">mysteriously attained a 4.1 unweighted GPA. Counselors are sweating.</tspan>
         </text>
         
-        <!-- Quote Box -->
-        <g transform="translate(0, 150)">
-          <rect width="640" height="60" rx="8" fill="#fff5f0" stroke="#ffbc42" stroke-width="1"/>
-          <path d="M 10 10 L 10 50" stroke="#ff6b35" stroke-width="4" stroke-linecap="round"/>
-          <text x="25" y="35" class="quote-text">"I didn't study, I just stared intensely at the paper and a 4.1 appeared."</text>
+        <g transform="translate(0, 85)">
+          <rect width="640" height="50" rx="8" fill="#fff5f0" stroke="#ffbc42" stroke-width="1"/>
+          <path d="M 10 10 L 10 40" stroke="#ff6b35" stroke-width="4" stroke-linecap="round"/>
+          <text x="25" y="30" class="quote-text">"I didn't even study, I just stared intensely at OneNote and a 4.1 appeared."</text>
         </g>
-      </g>
-    </g>
-
-    <!-- TEACHER FEATURE: MR. SCOTT -->
-    <g transform="translate(0, 770)">
-      <rect class="card-bg" width="700" height="290" rx="16" />
-      <path d="M 16 0 L 684 0 Q 700 0 700 16 L 700 10 L 0 10 L 0 16 Q 0 0 16 0 Z" fill="#2b2b45" />
-      
-      <g transform="translate(30, 40)">
-        <text class="card-title" y="0">🧪 Faculty Spotlight: Mr. Scott is Too Chill</text>
-        <text class="card-text" y="35">
-          <tspan x="0" dy="0">While lab goggles fly and Bunsen burners hiss, Room 204 remains</tspan>
-          <tspan x="0" dy="24">an oasis of pure tranquility. Acclaimed as the most chill science</tspan>
-          <tspan x="0" dy="24">teacher in the Pacific Northwest, Mr. Scott sips chamomile tea</tspan>
-          <tspan x="0" dy="24">while narrating chemical bonds like a nature documentary.</tspan>
-          <tspan x="0" dy="30" font-weight="600" fill="#ff6b35">Secret to management? "It's all about the vibes, man."</tspan>
-        </text>
       </g>
     </g>
 
@@ -121,40 +125,34 @@
     <!-- ================= COLUMN 2: SIDEBAR ================= -->
     <g transform="translate(740, 0)">
       
-      <!-- INTERACTIVE POLL WIDGET (USING SVG/JS) -->
+      <!-- INTERACTIVE POLL WIDGET -->
       <g transform="translate(0, 0)">
         <rect class="card-bg" width="360" height="420" rx="16" />
         <path d="M 16 0 L 344 0 Q 360 0 360 16 L 360 10 L 0 10 L 0 16 Q 0 0 16 0 Z" fill="#ffbc42" />
         
         <g transform="translate(25, 40)">
-          <text class="sidebar-title" y="0">📊 Odle Live Poll (2026)</text>
-          <text class="card-text" y="30" font-weight="600">Where is Ishaan actually right now?</text>
+          <text class="sidebar-title" y="0">📊 Odle Live Poll</text>
+          <text class="card-text" y="30" font-weight="600">What is Ishaan doing in India right now?</text>
           
-          <!-- Poll Options (Clickable via embedded JS script) -->
           <g transform="translate(0, 50)">
-            
-            <!-- Option 1 -->
             <g class="poll-opt" onclick="vote(0)">
               <rect width="310" height="45" rx="8" fill="#f4f4f6" stroke="#ddd" />
-              <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">🎮 Speedrunning video games</text>
+              <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">🛕 Attending a 72-hour wedding</text>
               <text id="res0" x="290" y="28" font-family="Inter" font-size="14" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
             </g>
             
-            <!-- Option 2 -->
             <g class="poll-opt" transform="translate(0, 55)" onclick="vote(1)">
               <rect width="310" height="45" rx="8" fill="#f4f4f6" stroke="#ddd" />
-              <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">🚗 Stuck in Seattle traffic</text>
+              <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">💻 Crafting Outlook taunts</text>
               <text id="res1" x="290" y="28" font-family="Inter" font-size="14" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
             </g>
 
-            <!-- Option 3 -->
             <g class="poll-opt" transform="translate(0, 110)" onclick="vote(2)">
               <rect width="310" height="45" rx="8" fill="#f4f4f6" stroke="#ddd" />
-              <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">🥟 Eating infinite dim sum</text>
+              <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">👑 Aura farming in Mumbai</text>
               <text id="res2" x="290" y="28" font-family="Inter" font-size="14" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
             </g>
 
-            <!-- Option 4 -->
             <g class="poll-opt" transform="translate(0, 165)" onclick="vote(3)">
               <rect width="310" height="45" rx="8" fill="#f4f4f6" stroke="#ddd" />
               <text x="15" y="28" font-family="Inter" font-size="14" fill="#33">✨ All of the above</text>
@@ -166,32 +164,32 @@
         </g>
       </g>
 
-      <!-- LUNCH MENU -->
+      <!-- CREATOR SPOTLIGHT -->
       <g transform="translate(0, 450)">
-        <rect class="card-bg" width="360" height="190" rx="16" />
+        <rect class="card-bg" width="360" height="180" rx="16" />
         <path d="M 16 0 L 344 0 Q 360 0 360 16 L 360 10 L 0 10 L 0 16 Q 0 0 16 0 Z" fill="#ff6b35" />
         <g transform="translate(25, 40)">
-          <text class="sidebar-title" y="0">📢 Cafeteria Watch</text>
+          <text class="sidebar-title" y="0">✍️ Editor-in-Chief</text>
           <text class="card-text" y="30">
-            <tspan x="0" dy="0" font-weight="bold">Today's Special:</tspan>
-            <tspan x="0" dy="22">Mystery Pizza Rectangle™ &amp;</tspan>
-            <tspan x="0" dy="22">lukewarm chocolate milk.</tspan>
-            <tspan x="0" dy="28" fill="#e63946" font-weight="bold">Estimated Survival Rate: 84%</tspan>
+            <tspan x="0" dy="0" font-weight="bold">Aarav Kasula (6th Grade)</tspan>
+            <tspan x="0" dy="22">Reporting live directly from 1st</tspan>
+            <tspan x="0" dy="22">period Mr. Scott's science class</tspan>
+            <tspan x="0" dy="22" font-style="italic" fill="#666">while staring into OneNote.</tspan>
           </text>
         </g>
       </g>
 
       <!-- WEATHER REPORT -->
-      <g transform="translate(0, 670)">
-        <rect class="card-bg" width="360" height="190" rx="16" />
+      <g transform="translate(0, 655)">
+        <rect class="card-bg" width="360" height="175" rx="16" />
         <path d="M 16 0 L 344 0 Q 360 0 360 16 L 360 10 L 0 10 L 0 16 Q 0 0 16 0 Z" fill="#2b2b45" />
         <g transform="translate(25, 40)">
           <text class="sidebar-title" y="0">🏆 Campus Weather</text>
           <text class="card-text" y="30">
-            <tspan x="0" dy="0" font-weight="bold">Bellevue, WA: 52°F</tspan>
-            <tspan x="0" dy="22">Classic 2026 drizzle.</tspan>
-            <tspan x="0" dy="25" fill="#666" font-style="italic">Perfect weather to pretend</tspan>
-            <tspan x="0" dy="20" fill="#666" font-style="italic">you did your science homework.</tspan>
+            <tspan x="0" dy="0" font-weight="bold">Bellevue, WA: 51°F</tspan>
+            <tspan x="0" dy="22">Peak 2026 autumn drizzle.</tspan>
+            <tspan x="0" dy="22" fill="#666" font-style="italic">Ideal conditions for doing</tspan>
+            <tspan x="0" dy="20" fill="#666" font-style="italic">absolutely nothing on OneNote.</tspan>
           </text>
         </g>
       </g>
@@ -201,15 +199,15 @@
   </g>
 
   <!-- FOOTER -->
-  <g transform="translate(0, 1720)">
+  <g transform="translate(0, 1870)">
     <rect fill="#2b2b45" width="1200" height="80" />
-    <text x="600" y="45" class="footer-text">© 2026 Odle Middle School Chronicle • Built entirely inside a self-contained SVG file.</text>
+    <text x="600" y="45" class="footer-text">© 2026 Odle Middle School Chronicle • Built fully responsive inside an SVG.</text>
   </g>
 
   <!-- EMBEDDED JAVASCRIPT FOR THE POLL -->
   <script type="text/javascript">
     <![CDATA[
-      let votes = [12, 45, 89, 154];
+      let votes = [34, 82, 115, 240];
       let hasVoted = false;
 
       function vote(index) {
