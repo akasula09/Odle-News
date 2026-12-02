@@ -1,264 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 950" width="100%" height="100%">
-  <defs>
-    <style>
-      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&amp;family=Outfit:wght@600;800&amp;display=swap');
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <style>
+    .loading {
+      font-family: system-ui, sans-serif;
+      fill: #ff7e5f;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
 
-      svg {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100vw;
-        height: 100vh;
-        background: #f4f1ea;
-      }
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#1a1a1a" />
 
-      .card-base { fill: #ffffff; filter: drop-shadow(0px 8px 20px rgba(43, 43, 69, 0.07)); transition: height 0.2s ease; }
-      
-      .title { font-family: 'Outfit', sans-serif; font-weight: 800; fill: #ffffff; font-size: 38px; letter-spacing: -0.5px; }
-      .subtitle { font-family: 'Plus Jakarta Sans', sans-serif; fill: #ffffff; font-size: 15px; opacity: 0.9; font-weight: 600; }
-      .badge-text { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; fill: #2b2b45; font-size: 12px; }
-      
-      .card-title { font-family: 'Outfit', sans-serif; font-weight: 800; fill: #2b2b45; font-size: 20px; }
-      .card-text { font-family: 'Plus Jakarta Sans', sans-serif; fill: #555566; font-size: 13px; line-height: 1.5; font-weight: 400; }
-      
-      .sidebar-title { font-family: 'Outfit', sans-serif; font-weight: 800; fill: #2b2b45; font-size: 16px; }
-      
-      /* Poll Options */
-      .poll-opt { cursor: pointer; }
-      .poll-opt rect { transition: all 0.2s; fill: #f8f8fc; stroke: #e2e2ee; stroke-width: 1.5; }
-      .poll-opt:hover rect { fill: #fff1eb !important; stroke: #ff6b35; }
+  <!-- Loading message (visible before HTML loads) -->
+  <text id="loader" x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" class="loading">
+    Loading from jsDelivr...
+  </text>
 
-      /* Dropdown Button */
-      .dropdown-btn { cursor: pointer; }
-      .dropdown-btn rect { fill: #2b2b45; transition: 0.2s; }
-      .dropdown-btn:hover rect { fill: #ff6b35; }
+  <!-- Container for the external HTML -->
+  <foreignObject x="0" y="0" width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" id="container" style="width: 100%; height: 100%;">
+      <!-- External HTML will be injected here -->
+    </div>
+  </foreignObject>
 
-      /* Collapsible Content */
-      .collapse-box {
-        opacity: 0;
-        visibility: hidden;
-        transition: opacity 0.2s ease-in-out;
-      }
-      .collapse-box.show {
-        opacity: 1;
-        visibility: visible;
-      }
-
-      .footer-text { font-family: 'Plus Jakarta Sans', sans-serif; fill: #ffffff; font-size: 12px; opacity: 0.8; text-anchor: middle; font-weight: 600; }
-    </style>
-
-    <linearGradient id="sunsetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1e1e2f" />
-      <stop offset="50%" stop-color="#ff6b35" />
-      <stop offset="100%" stop-color="#ffbc42" />
-    </linearGradient>
-  </defs>
-
-  <rect width="1200" height="950" fill="#f4f1ea" />
-
-  <!-- HEADER -->
-  <g>
-    <rect fill="url(#sunsetGrad)" width="1200" height="150" />
-    <text x="600" y="55" text-anchor="middle" class="title">⚡ The Odle Chronicle</text>
-    <text x="600" y="85" text-anchor="middle" class="subtitle">Aarav Kasula's 6th Grade News • Reporting Live from 1st Period Mr. Scott</text>
-    
-    <g transform="translate(500, 105)">
-      <rect width="200" height="28" rx="14" fill="#ffbc42" />
-      <text x="100" y="18" text-anchor="middle" class="badge-text">📅 Fall 2026 Edition</text>
-    </g>
-  </g>
-
-  <!-- CONTAINER -->
-  <g transform="translate(50, 180)">
-
-    <!-- ================= COLUMN 1: MAIN NEWS (ACCORDIONS) ================= -->
-    <g id="main-column">
-      
-      <!-- STORY 1: ISHAAN -->
-      <g id="wrapper-1" transform="translate(0, 0)">
-        <rect id="bg-1" class="card-base" width="700" height="95" rx="12" stroke="#ff6b35" stroke-width="2" />
-        <path d="M 12 0 L 688 0 Q 700 0 700 12 L 700 8 L 0 8 L 0 12 Q 0 0 12 0 Z" fill="#ff6b35" />
-        
-        <g transform="translate(20, 25)">
-          <text class="card-title" y="0">🚨 Ishaan's 3-Month India Wedding Flex &amp; Outlook Warfare</text>
-          <text class="card-text" y="22">Click the button on the right to read the leaked email.</text>
-        </g>
-
-        <!-- Bulletproof Inline onclick Trigger -->
-        <g class="dropdown-btn" transform="translate(625, 25)" onclick="toggleStory(1)">
-          <rect width="45" height="32" rx="6" />
-          <text id="btn-1" x="22.5" y="21" fill="#fff" font-family="Outfit" font-size="14" font-weight="bold" text-anchor="middle">▼</text>
-        </g>
-
-        <!-- Dropdown Box -->
-        <g id="box-1" class="collapse-box" transform="translate(20, 70)">
-          <rect width="660" height="125" rx="6" fill="#fff9f5" stroke="#ffe0d1" />
-          <text x="15" y="25" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35">✉️ Disclosed Email from Ishaan:</text>
-          <text x="15" y="48" font-family="Plus Jakarta Sans" font-size="11" font-style="italic" fill="#444">
-            <tspan x="15" dy="0">"Hello! How's it going my aura farming broski's! I've been having fun on this trip.</tspan>
-            <tspan x="15" dy="16">But I do miss those days where we all just yap. Excited to see you all after December!</tspan>
-            <tspan x="15" dy="16">You all better be bored without me while I am having the time of my life :)</tspan>
-            <tspan x="15" dy="16">... JK hope you all are having fun!"</tspan>
-          </text>
-        </g>
-      </g>
-
-
-      <!-- STORY 2: MR. SCOTT -->
-      <g id="wrapper-2" transform="translate(0, 115)">
-        <rect id="bg-2" class="card-base" width="700" height="95" rx="12" />
-        <path d="M 12 0 L 688 0 Q 700 0 700 12 L 700 8 L 0 8 L 0 12 Q 0 0 12 0 Z" fill="#2b2b45" />
-        
-        <g transform="translate(20, 25)">
-          <text class="card-title" y="0">🧪 Mr. Scott's Anti-Stimulation OneNote Experiment</text>
-          <text class="card-text" y="22">Click the button to reveal why 1st period involves doing nothing.</text>
-        </g>
-
-        <g class="dropdown-btn" transform="translate(625, 25)" onclick="toggleStory(2)">
-          <rect width="45" height="32" rx="6" />
-          <text id="btn-2" x="22.5" y="21" fill="#fff" font-family="Outfit" font-size="14" font-weight="bold" text-anchor="middle">▼</text>
-        </g>
-
-        <g id="box-2" class="collapse-box" transform="translate(20, 70)">
-          <rect width="660" height="95" rx="6" fill="#f4f4fa" stroke="#d5d5e2" />
-          <text x="15" y="25" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#2b2b45">🔬 Scientific Analysis of Doing Nothing:</text>
-          <text x="15" y="48" font-family="Plus Jakarta Sans" font-size="11" fill="#444">
-            <tspan x="15" dy="0">Mr. Scott noted 6th graders are stimulated way too much today.</tspan>
-            <tspan x="15" dy="16">His diagnosis? Doing nothing is now a lost art. Solution: Just sit on OneNote</tspan>
-            <tspan x="15" dy="16">and gaze into the digital void.</tspan>
-          </text>
-        </g>
-      </g>
-
-
-      <!-- STORY 3: GPA -->
-      <g id="wrapper-3" transform="translate(0, 230)">
-        <rect id="bg-3" class="card-base" width="700" height="95" rx="12" />
-        <path d="M 12 0 L 688 0 Q 700 0 700 12 L 700 8 L 0 8 L 0 12 Q 0 0 12 0 Z" fill="#ffbc42" />
-        
-        <g transform="translate(20, 25)">
-          <text class="card-title" y="0">📚 The 4.1 Unweighted GPA Matrix Glitch</text>
-          <text class="card-text" y="22">Click the button to see how 20 students broke physics.</text>
-        </g>
-
-        <g class="dropdown-btn" transform="translate(625, 25)" onclick="toggleStory(3)">
-          <rect width="45" height="32" rx="6" />
-          <text id="btn-3" x="22.5" y="21" fill="#fff" font-family="Outfit" font-size="14" font-weight="bold" text-anchor="middle">▼</text>
-        </g>
-
-        <g id="box-3" class="collapse-box" transform="translate(20, 70)">
-          <rect width="660" height="85" rx="6" fill="#fffdf5" stroke="#ffeaa7" />
-          <text x="15" y="25" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#b8860b">💡 Confidential Counseling Report:</text>
-          <text x="15" y="48" font-family="Plus Jakarta Sans" font-size="11" font-style="italic" fill="#444">
-            "We don't even know how this is mathematically possible without curving P.E. or staring intensely at OneNote."
-          </text>
-        </g>
-      </g>
-
-    </g>
-
-
-    <!-- ================= COLUMN 2: SIDEBAR ================= -->
-    <g transform="translate(730, 0)">
-      
-      <!-- POLL WIDGET -->
-      <g>
-        <rect class="card-base" width="370" height="320" rx="12" />
-        <path d="M 12 0 L 358 0 Q 370 0 370 12 L 370 8 L 0 8 L 0 12 Q 0 0 12 0 Z" fill="#ffbc42" />
-        
-        <g transform="translate(20, 22)">
-          <text class="sidebar-title" y="0">📊 Odle Live Poll</text>
-          <text class="card-text" y="18" font-weight="bold">What is Ishaan doing in India?</text>
-          
-          <g transform="translate(0, 30)">
-            <g class="poll-opt" onclick="vote(0)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">🛕 Attending a 72-hr wedding</text><text id="res0" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
-            <g class="poll-opt" onclick="vote(1)" transform="translate(0, 39)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">💻 Crafting Outlook taunts</text><text id="res1" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
-            <g class="poll-opt" onclick="vote(2)" transform="translate(0, 78)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">👑 Aura farming in Mumbai</text><text id="res2" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
-            <g class="poll-opt" onclick="vote(3)" transform="translate(0, 117)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">✨ All of the above</text><text id="res3" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
-            <text id="poll-prompt" x="0" y="170" font-family="Plus Jakarta Sans" font-size="11" fill="#888">Click any option to cast your vote!</text>
-          </g>
-        </g>
-      </g>
-
-      <!-- CREATOR INFO -->
-      <g transform="translate(0, 340)">
-        <rect class="card-base" width="370" height="115" rx="12" />
-        <path d="M 12 0 L 358 0 Q 370 0 370 12 L 370 8 L 0 8 L 0 12 Q 0 0 12 0 Z" fill="#ff6b35" />
-        <g transform="translate(20, 22)">
-          <text class="sidebar-title" y="0">✍️ Editor-in-Chief</text>
-          <text class="card-text" y="22">
-            <tspan x="0" dy="0" font-weight="bold">Aarav Kasula (6th Grade)</tspan>
-            <tspan x="0" dy="16">Reporting live from 1st period Mr. Scott</tspan>
-            <tspan x="0" dy="16" font-style="italic" fill="#777">while staring into an empty OneNote.</tspan>
-          </text>
-        </g>
-      </g>
-
-    </g>
-
-  </g>
-
-  <!-- FOOTER -->
-  <g transform="translate(0, 870)">
-    <rect fill="#1e1e2f" width="1200" height="80" />
-    <text x="600" y="45" class="footer-text">© 2026 Odle Middle School Chronicle • Self-contained SVG web app hosted on GitHub.</text>
-  </g>
-
-  <!-- BULLETPROOF GLOBAL JAVASCRIPT -->
   <script type="text/javascript">
     <![CDATA[
-      var openStates = { 1: false, 2: false, 3: false };
+    (async () => {
+      // 👇 PUT YOUR JSDELIVR LINK HERE 👇
+      const jsdelivrUrl = 'https://raw.githubusercontent.com/akasula09/Odle-News/refs/heads/main/FINAL.html';
+      
+      const container = document.getElementById('container');
+      const loader = document.getElementById('loader');
 
-      function toggleStory(id) {
-        openStates[id] = !openStates[id];
-        var box = document.getElementById('box-' + id);
-        var bg = document.getElementById('bg-' + id);
-        var btn = document.getElementById('btn-' + id);
-
-        if (openStates[id]) {
-          box.classList.add('show');
-          btn.textContent = "▲";
-          if(id === 1) bg.setAttribute('height', '215');
-          if(id === 2) bg.setAttribute('height', '185');
-          if(id === 3) bg.setAttribute('height', '175');
-        } else {
-          box.classList.remove('show');
-          btn.textContent = "▼";
-          bg.setAttribute('height', '95');
-        }
-
-        updateCardPositions();
-      }
-
-      function updateCardPositions() {
-        var h1 = parseInt(document.getElementById('bg-1').getAttribute('height'));
-        var h2 = parseInt(document.getElementById('bg-2').getAttribute('height'));
+      try {
+        const response = await fetch(jsdelivrUrl);
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
         
-        var pos2 = h1 + 20;
-        document.getElementById('wrapper-2').setAttribute('transform', 'translate(0, ' + pos2 + ')');
-
-        var pos3 = pos2 + h2 + 20;
-        document.getElementById('wrapper-3').setAttribute('transform', 'translate(0, ' + pos3 + ')');
-      }
-
-      var votes = [42, 95, 130, 280];
-      function vote(index) {
-        votes[index]++;
-        var total = votes.reduce(function(a, b) { return a + b; }, 0);
+        const htmlContent = await response.text();
         
-        for (var i = 0; i < 4; i++) {
-          var pct = Math.round((votes[i] / total) * 100);
-          var el = document.getElementById('res' + i);
-          if(el) el.textContent = pct + '%';
-        }
+        // Hide loader
+        if (loader) loader.style.display = 'none';
         
-        var prompt = document.getElementById('poll-prompt');
-        if(prompt) {
-          prompt.textContent = "Thanks for voting! Total votes: " + total;
-          prompt.setAttribute("fill", "#ff6b35");
-          prompt.setAttribute("font-weight", "bold");
+        // Inject HTML
+        container.innerHTML = htmlContent;
+
+        // Execute any script tags found in the loaded HTML
+        const scripts = container.querySelectorAll('script');
+        scripts.forEach(oldScript => {
+          const newScript = document.createElement('script');
+          Array.from(oldScript.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value));
+          newScript.appendChild(document.createTextNode(oldScript.innerHTML));
+          oldScript.parentNode.replaceChild(newScript, oldScript);
+        });
+
+      } catch (error) {
+        if (loader) {
+          loader.textContent = 'Failed to load: ' + error.message;
+          loader.style.fill = '#ff4a4a';
         }
+        console.error('SVG Fetch Error:', error);
       }
+    })();
     ]]>
   </script>
 </svg>
