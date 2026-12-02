@@ -27,7 +27,7 @@
     <![CDATA[
     (async () => {
       // 👇 PUT YOUR JSDELIVR LINK HERE 👇
-      const jsdelivrUrl = 'https://raw.githubusercontent.com/akasula09/Odle-News/refs/heads/main/FINAL.html';
+      const jsdelivrUrl = 'https://cdn.jsdelivr.net/gh/akasula09/Odle-News@main/FINAL.html';
       
       const container = document.getElementById('container');
       const loader = document.getElementById('loader');
