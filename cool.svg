@@ -1,51 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMid meet" style="width: 100vw; height: 100vh; position: fixed; top: 0; left: 0; background-color: #121210;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" width="100%" height="100%" preserveAspectRatio="xMidYMid meet">
   <defs>
-    <!-- Fonts -->
-    <style>
+    <!-- Embedded Fonts via standard CSS -->
+    <style type="text/css">
       @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Special+Elite&amp;display=swap');
 
-      .paper-bg { fill: #fbf9f1; transition: fill 0.4s ease; }
-      .paper-texture { opacity: 0.04; mix-blend-mode: multiply; pointer-events: none; }
+      :root {
+        --bg-color: #fbf9f1;
+        --text-main: #111111;
+        --text-muted: #444444;
+        --text-body: #2b2b2b;
+        --line-color: #111111;
+        --grid-color: #dddddd;
+      }
+
+      .paper-bg { fill: var(--bg-color); transition: fill 0.3s ease; }
+      .paper-texture { opacity: 0.035; mix-blend-mode: multiply; pointer-events: none; }
       
-      /* Typography Classes */
-      .masthead { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 72px; fill: var(--text-main, #1a1a1a); letter-spacing: -1px; text-anchor: middle; transition: fill 0.4s; }
-      .subhead-text { font-family: 'Libre Baskerville', serif; font-size: 13px; fill: var(--text-muted, #444); text-anchor: middle; font-style: italic; transition: fill 0.4s; }
-      .meta-box-text { font-family: 'Libre Baskerville', serif; font-size: 11px; fill: var(--text-main, #222); text-anchor: middle; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; transition: fill 0.4s;}
+      /* Typography */
+      .masthead { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 72px; fill: var(--text-main); letter-spacing: -1px; text-anchor: middle; transition: fill 0.3s; }
+      .subhead-text { font-family: 'Libre Baskerville', serif; font-size: 13px; fill: var(--text-muted); text-anchor: middle; font-style: italic; transition: fill 0.3s; }
+      .meta-box-text { font-family: 'Libre Baskerville', serif; font-size: 11px; fill: var(--text-main); text-anchor: middle; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; transition: fill 0.3s; }
       
-      .headline { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 42px; fill: var(--text-main, #111); line-height: 1.1; transition: fill 0.4s; }
+      .headline { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 42px; fill: var(--text-main); line-height: 1.1; transition: fill 0.3s; }
       .kicker { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 14px; fill: #b22222; text-transform: uppercase; letter-spacing: 2px; }
-      .deck { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 16px; fill: var(--text-muted, #333); line-height: 1.4; transition: fill 0.4s; }
+      .deck { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 16px; fill: var(--text-muted); line-height: 1.4; transition: fill 0.3s; }
       
-      .body-text { font-family: 'Libre Baskerville', Georgia, serif; font-size: 13px; fill: var(--text-body, #2b2b2b); line-height: 1.65; transition: fill 0.4s; }
+      .body-text { font-family: 'Libre Baskerville', Georgia, serif; font-size: 13px; fill: var(--text-body); line-height: 1.65; transition: fill 0.3s; }
       .drop-cap { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; font-size: 52px; fill: #b22222; }
       
-      .section-header { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 18px; fill: var(--text-main, #111); border-bottom: 2px solid var(--text-main, #111); transition: fill 0.4s, border-color 0.4s; }
-      .caption { font-family: 'Libre Baskerville', serif; font-size: 10px; fill: #668; font-style: italic; }
+      .section-header { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 18px; fill: var(--text-main); transition: fill 0.3s; }
+      .caption { font-family: 'Libre Baskerville', serif; font-size: 10px; fill: #555; font-style: italic; }
       
       .pull-quote { font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: 700; font-size: 22px; fill: #b22222; text-anchor: middle; line-height: 1.3; }
       
-      /* Interactive elements */
+      /* Interactive Buttons */
       .interactive-btn { cursor: pointer; }
       .interactive-btn:hover rect { fill: #b22222 !important; }
       .interactive-btn:hover text { fill: #ffffff !important; }
     </style>
 
-    <!-- SVG Patterns -->
+    <!-- Dot Matrix Background Pattern -->
     <pattern id="dot-pattern" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" style="fill: #111; opacity: 0.3;" />
+      <circle cx="2" cy="2" r="1" style="fill: #111; opacity: 0.25;" />
     </pattern>
   </defs>
 
-  <!-- Script for interactivity & CSS variables control -->
+  <!-- Fullscreen HTML Container Styling via SVG style attribute -->
+  <style>
+    svg {
+      background-color: #0d0d0c;
+      display: block;
+      margin: auto;
+    }
+  </style>
+
+  <!-- Interactive JavaScript Engine -->
   <script type="text/javascript">
     <![CDATA[
-      // Text Resizing
+      // 1. Text Resizing Logic
       let fontSizeState = 0;
       function toggleTextSize() {
         fontSizeState = (fontSizeState + 1) % 3;
         const bodyTexts = document.querySelectorAll('.dynamic-text');
-        const scale = [1, 1.12, 0.9];
-        const currentScale = scale[fontSizeState];
+        const scaleValues = [1, 1.1, 0.92];
+        const currentScale = scaleValues[fontSizeState];
         
         bodyTexts.forEach(el => {
           el.setAttribute('transform', `scale(${currentScale})`);
@@ -56,103 +74,97 @@
         btnText.textContent = labels[fontSizeState];
       }
 
-      // Dark / Sepia Edition Toggle
+      // 2. Theme / Edition Toggle Logic
       let editionDark = false;
       function toggleEdition() {
         editionDark = !editionDark;
-        const bg = document.getElementById('paper-background');
         const root = document.documentElement;
         const btnText = document.getElementById('edition-btn-text');
-        const gridLines = document.querySelectorAll('.grid-line');
-        const hrLines = document.querySelectorAll('.hr-line');
 
-        if(editionDark) {
-          bg.setAttribute('fill', '#1a1a18');
-          root.style.setProperty('--text-main', '#f0ebd8');
-          root.style.setProperty('--text-muted', '#b8b29e');
-          root.style.setProperty('--text-body', '#d2ccb8');
-          gridLines.forEach(l => l.setAttribute('stroke', '#333'));
-          hrLines.forEach(l => l.setAttribute('stroke', '#f0ebd8'));
+        if (editionDark) {
+          root.style.setProperty('--bg-color', '#181816');
+          root.style.setProperty('--text-main', '#f2ece4');
+          root.style.setProperty('--text-muted', '#b5ad9e');
+          root.style.setProperty('--text-body', '#d4cebe');
+          root.style.setProperty('--line-color', '#f2ece4');
+          root.style.setProperty('--grid-color', '#333330');
           btnText.textContent = "EDITION: DARK";
         } else {
-          bg.setAttribute('fill', '#fbf9f1');
+          root.style.setProperty('--bg-color', '#fbf9f1');
           root.style.setProperty('--text-main', '#111111');
           root.style.setProperty('--text-muted', '#444444');
           root.style.setProperty('--text-body', '#2b2b2b');
-          gridLines.forEach(l => l.setAttribute('stroke', '#ddd'));
-          hrLines.forEach(l => l.setAttribute('stroke', '#111'));
+          root.style.setProperty('--line-color', '#111111');
+          root.style.setProperty('--grid-color', '#dddddd');
           btnText.textContent = "EDITION: LIGHT";
         }
       }
       
-      // Rubber Stamp Toggle
+      // 3. Rubber Stamp Logic
       function stampApproved() {
         const stamp = document.getElementById('approval-stamp');
-        stamp.style.display = stamp.style.display === 'none' ? 'block' : 'none';
+        stamp.style.display = (stamp.style.display === 'none' || stamp.style.display === '') ? 'block' : 'none';
       }
     ]]>
   </script>
 
-  <!-- Paper Background -->
-  <rect id="paper-background" width="1200" height="1600" class="paper-bg" />
-  
-  <!-- Subtle background noise/texture -->
+  <!-- Background Paper & Texture -->
+  <rect width="1200" height="1600" class="paper-bg" />
   <rect width="1200" height="1600" fill="url(#dot-pattern)" class="paper-texture" />
 
   <!-- ==================== HEADER / MASTHEAD ==================== -->
   <g id="masthead-group">
-    <!-- Top Meta Bar -->
-    <line x1="50" y1="30" x2="1150" y2="30" class="hr-line" stroke="#111" stroke-width="1" />
-    <line x1="50" y1="34" x2="1150" y2="34" class="hr-line" stroke="#111" stroke-width="3" />
+    <!-- Top Rule Lines -->
+    <line x1="50" y1="30" x2="1150" y2="30" stroke="var(--line-color)" stroke-width="1" />
+    <line x1="50" y1="34" x2="1150" y2="34" stroke="var(--line-color)" stroke-width="3" />
     
     <text x="70" y="24" class="meta-box-text" text-anchor="start">Vol. CXXIV No. 42</text>
-    <text x="600" y="24" class="meta-box-text">The Vector Gazette • Screen-Fit Edition</text>
+    <text x="600" y="24" class="meta-box-text">The Vector Gazette • Universal Viewport Edition</text>
     <text x="1130" y="24" class="meta-box-text" text-anchor="end">Friday, Oct 24, 2025</text>
 
-    <!-- Weather / Price Widget Left -->
+    <!-- Header Widgets Left -->
     <text x="70" y="52" class="subhead-text" text-anchor="start">WEATHER: Scalable &amp; Crisp</text>
     <text x="70" y="64" class="subhead-text" text-anchor="start">TEMP: Infinite Vector Degrees</text>
 
     <!-- Main Title -->
     <text x="600" y="120" class="masthead">THE VECTOR GAZETTE</text>
-    
-    <text x="600" y="142" class="subhead-text">"All the News That's Fit to Rasterize — Perfectly Fitted to Every Display"</text>
+    <text x="600" y="142" class="subhead-text">"All the News That's Fit to Rasterize — Perfectly Fitted to Any Screen Size"</text>
 
-    <!-- Price Right -->
+    <!-- Header Widgets Right -->
     <text x="1130" y="52" class="subhead-text" text-anchor="end">PRICE: $0.00 (Pure SVG)</text>
     <text x="1130" y="64" class="subhead-text" text-anchor="end">INDEX: DOM • CSS • XML</text>
 
-    <!-- Interactive Controls Bar inside Header -->
-    <g transform="translate(810, 42)" class="interactive-btn" onclick="toggleTextSize()">
+    <!-- Interactive Control Buttons -->
+    <g transform="translate(800, 42)" class="interactive-btn" onclick="toggleTextSize()">
       <rect x="0" y="0" width="115" height="24" fill="#111" rx="2"/>
       <text id="zoom-btn-text" x="57.5" y="16" fill="#fff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">TEXT: REGULAR</text>
     </g>
 
-    <g transform="translate(935, 42)" class="interactive-btn" onclick="toggleEdition()">
-      <rect x="0" y="0" width="105" height="24" fill="#333" rx="2"/>
-      <text id="edition-btn-text" x="52.5" y="16" fill="#fff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">EDITION: LIGHT</text>
+    <g transform="translate(925, 42)" class="interactive-btn" onclick="toggleEdition()">
+      <rect x="0" y="0" width="110" height="24" fill="#333" rx="2"/>
+      <text id="edition-btn-text" x="55" y="16" fill="#fff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">EDITION: LIGHT</text>
     </g>
 
-    <g transform="translate(1050, 42)" class="interactive-btn" onclick="stampApproved()">
-      <rect x="0" y="0" width="80" height="24" fill="#b22222" rx="2"/>
-      <text x="40" y="16" fill="#fff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">STAMP</text>
+    <g transform="translate(1045, 42)" class="interactive-btn" onclick="stampApproved()">
+      <rect x="0" y="0" width="85" height="24" fill="#b22222" rx="2"/>
+      <text x="42.5" y="16" fill="#fff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">STAMP</text>
     </g>
 
-    <!-- Bottom Masthead Border -->
-    <line x1="50" y1="155" x2="1150" y2="155" class="hr-line" stroke="#111" stroke-width="1" />
-    <line x1="50" y1="159" x2="1150" y2="159" class="hr-line" stroke="#111" stroke-width="3" />
+    <!-- Bottom Masthead Rules -->
+    <line x1="50" y1="155" x2="1150" y2="155" stroke="var(--line-color)" stroke-width="1" />
+    <line x1="50" y1="159" x2="1150" y2="159" stroke="var(--line-color)" stroke-width="3" />
   </g>
 
   <!-- ==================== LAYOUT GRID LINES ==================== -->
-  <line x1="383" y1="180" x2="383" y2="1540" class="grid-line" stroke="#ddd" stroke-width="1" stroke-dasharray="4,4"/>
-  <line x1="766" y1="180" x2="766" y2="1540" class="grid-line" stroke="#ddd" stroke-width="1" stroke-dasharray="4,4"/>
-  <line x1="50" y1="1550" x2="1150" y2="1550" class="hr-line" stroke="#111" stroke-width="2"/>
+  <line x1="383" y1="180" x2="383" y2="1540" stroke="var(--grid-color)" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="766" y1="180" x2="766" y2="1540" stroke="var(--grid-color)" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="50" y1="1550" x2="1150" y2="1550" stroke="var(--line-color)" stroke-width="2"/>
 
 
   <!-- ==================== COLUMN 1: LEAD STORY ==================== -->
   <g transform="translate(50, 180)">
     <text x="0" y="20" class="kicker">BREAKING DISCOVERY</text>
-    <text x="0" y="60" class="headline" width="310">DOMINION OF SCALABLE GRAPHICS DECLARED</text>
+    <text x="0" y="60" class="headline">DOMINION OF SCALABLE GRAPHICS DECLARED</text>
     <text x="0" y="115" class="deck">Entire publication engineered inside a solitary text file without a single external asset request.</text>
 
     <!-- Hero Vector Illustration -->
@@ -190,9 +202,9 @@
       </g>
     </g>
 
-    <!-- Sub-section inside Column 1 -->
+    <!-- Market Watch Sub-section -->
     <g transform="translate(0, 680)">
-      <line x1="0" y1="0" x2="315" y2="0" class="hr-line" stroke="#111" stroke-width="1"/>
+      <line x1="0" y1="0" x2="315" y2="0" stroke="var(--line-color)" stroke-width="1"/>
       <text x="0" y="18" class="section-header">Market Watch: Pixels Up</text>
       <text x="0" y="42" class="body-text" font-weight="bold">SVG Futures ............. +42.8%</text>
       <text x="0" y="62" class="body-text">Raster Graphics ......... -12.4%</text>
@@ -205,7 +217,7 @@
   <!-- ==================== COLUMN 2: FEATURE & QUOTE ==================== -->
   <g transform="translate(395, 180)">
     <text x="0" y="20" class="kicker">EDITORIAL</text>
-    <text x="0" y="42" class="section-header" style="border:none; font-size:20px;">Why We Must Fit the Screen</text>
+    <text x="0" y="42" class="section-header" style="font-size: 20px;">Why We Must Fit the Screen</text>
     
     <g class="dynamic-text" transform="translate(0, 60)">
       <text x="0" y="15" class="body-text">Modern web pages weigh as much as an</text>
@@ -214,7 +226,7 @@
       <text x="0" y="75" class="body-text">Herein lies the remedy: strict XML.</text>
     </g>
 
-    <line x1="0" y1="155" x2="315" y2="155" class="grid-line" stroke="#ccc" stroke-width="1"/>
+    <line x1="0" y1="155" x2="315" y2="155" stroke="var(--grid-color)" stroke-width="1"/>
 
     <!-- Pull Quote Box -->
     <g transform="translate(0, 180)">
@@ -227,7 +239,7 @@
       <text x="157.5" y="115" class="pull-quote">fit in your pocket.”</text>
     </g>
 
-    <!-- Lower Article Column 2 -->
+    <!-- Lower Column 2 Article -->
     <g transform="translate(0, 360)">
       <text x="0" y="20" class="section-header">The Anatomy of an Element</text>
       
@@ -246,11 +258,11 @@
       </g>
     </g>
 
-    <!-- Mini diagram / infobox -->
+    <!-- Quick Stats Box -->
     <g transform="translate(0, 615)">
-      <rect x="0" y="0" width="315" height="150" fill="none" class="hr-line" stroke="#111" stroke-width="2"/>
-      <text x="15" y="25" font-family="'Playfair Display', serif" font-weight="bold" font-size="14px" fill="var(--text-main, #111)">QUICK STATS: SVG FILE</text>
-      <line x1="15" y1="35" x2="300" y2="35" class="hr-line" stroke="#111" stroke-width="1"/>
+      <rect x="0" y="0" width="315" height="150" fill="none" stroke="var(--line-color)" stroke-width="2"/>
+      <text x="15" y="25" class="section-header" style="font-size: 14px;">QUICK STATS: SVG FILE</text>
+      <line x1="15" y1="35" x2="300" y2="35" stroke="var(--line-color)" stroke-width="1"/>
       <text x="20" y="60" class="body-text">⚡ HTTP Requests Needed: <b>0</b></text>
       <text x="20" y="85" class="body-text">📦 File Weight: <b>Featherlight (~15KB)</b></text>
       <text x="20" y="110" class="body-text">🎨 Scaling: <b>preserveAspectRatio="meet"</b></text>
@@ -261,7 +273,7 @@
 
   <!-- ==================== COLUMN 3: CULTURE & WEATHER ==================== -->
   <g transform="translate(740, 180)">
-    <!-- Top Art / Illustration -->
+    <!-- Top Art Graphic -->
     <g transform="translate(0, 0)">
       <rect x="0" y="0" width="315" height="130" fill="#222" />
       <circle cx="157" cy="65" r="45" fill="none" stroke="#fbf9f1" stroke-width="1" stroke-dasharray="3,3"/>
@@ -271,7 +283,7 @@
 
     <g transform="translate(0, 145)">
       <text x="0" y="20" class="kicker">ARTS &amp; LETTERS</text>
-      <text x="0" y="42" font-family="'Playfair Display', serif" font-weight="bold" font-size="20px" fill="var(--text-main, #111)">The Death of the Div Tag?</text>
+      <text x="0" y="42" class="section-header" style="font-size: 20px;">The Death of the Div Tag?</text>
       
       <g class="dynamic-text" transform="translate(0, 60)">
         <text x="0" y="15" class="body-text">Philosophers of the web are locked in</text>
@@ -287,29 +299,29 @@
       </g>
     </g>
 
-    <!-- Classifieds / Notices Box -->
+    <!-- Classified Ads -->
     <g transform="translate(0, 375)">
-      <line x1="0" y1="0" x2="315" y2="0" class="hr-line" stroke="#111" stroke-width="2"/>
-      <text x="0" y="20" class="section-header">CLASSIFIED ADVERTISEMENTS</text>
+      <line x1="0" y1="0" x2="315" y2="0" stroke="var(--line-color)" stroke-width="2"/>
+      <text x="0" y="20" class="section-header" style="font-size: 16px;">CLASSIFIED ADVERTISEMENTS</text>
       
-      <text x="0" y="45" font-family="'Libre Baskerville', serif" font-size="11px" font-weight="bold" fill="var(--text-main, #111)">WANTED: SVG WIZARD</text>
+      <text x="0" y="45" font-family="'Libre Baskerville', serif" font-size="11px" font-weight="bold" fill="var(--text-main)">WANTED: SVG WIZARD</text>
       <text x="0" y="60" class="body-text">Must be fluent in cubic Bézier curves,</text>
       <text x="0" y="78" class="body-text">viewBoxes, and raw XML.</text>
-      <line x1="0" y1="90" x2="315" y2="90" class="grid-line" stroke="#ddd" stroke-width="1"/>
+      <line x1="0" y1="90" x2="315" y2="90" stroke="var(--grid-color)" stroke-width="1"/>
 
-      <text x="0" y="110" font-family="'Libre Baskerville', serif" font-size="11px" font-weight="bold" fill="var(--text-main, #111)">LOST &amp; FOUND</text>
+      <text x="0" y="110" font-family="'Libre Baskerville', serif" font-size="11px" font-weight="bold" fill="var(--text-main)">LOST &amp; FOUND</text>
       <text x="0" y="125" class="body-text">Lost semicolon on line 420. Finder</text>
       <text x="0" y="143" class="body-text">receives eternal gratitude &amp; valid syntax.</text>
-      <line x1="0" y1="155" x2="315" y2="155" class="grid-line" stroke="#ddd" stroke-width="1"/>
+      <line x1="0" y1="155" x2="315" y2="155" stroke="var(--grid-color)" stroke-width="1"/>
 
-      <text x="0" y="175" font-family="'Libre Baskerville', serif" font-size="11px" font-weight="bold" fill="var(--text-main, #111)">NOTICE</text>
+      <text x="0" y="175" font-family="'Libre Baskerville', serif" font-size="11px" font-weight="bold" fill="var(--text-main)">NOTICE</text>
       <text x="0" y="190" class="body-text">All pixels accounted for. None stretched.</text>
     </g>
 
-    <!-- Weather Report Box -->
+    <!-- Weather Forecast Box -->
     <g transform="translate(0, 600)">
       <rect x="0" y="0" width="315" height="150" fill="#f4f0e4" stroke="#111" stroke-width="1"/>
-      <text x="15" y="25" font-family="'Playfair Display', serif" font-weight="bold" font-size="14px">GLOBAL VECTOR FORECAST</text>
+      <text x="15" y="25" class="section-header" style="font-size: 14px;">GLOBAL VECTOR FORECAST</text>
       <line x1="15" y1="35" x2="300" y2="35" stroke="#111" stroke-width="0.5"/>
       
       <!-- Sun Graphic -->
@@ -328,8 +340,8 @@
 
   <!-- ==================== FOOTER / COLOPHON ==================== -->
   <g transform="translate(50, 1565)">
-    <text x="0" y="0" font-family="'Libre Baskerville', serif" font-size="10px" fill="var(--text-muted, #666)">THE VECTOR GAZETTE • PERFECTLY CENTERED &amp; FITTED • NO STRETCHING • 100% PURE SVG</text>
-    <text x="1100" y="0" font-family="'Libre Baskerville', serif" font-size="10px" fill="var(--text-muted, #666)" text-anchor="end">PAGE 1 OF 1</text>
+    <text x="0" y="0" font-family="'Libre Baskerville', serif" font-size="10px" fill="var(--text-muted)">THE VECTOR GAZETTE • PERFECTLY CENTERED &amp; FITTED • NO STRETCHING • 100% PURE SVG</text>
+    <text x="1100" y="0" font-family="'Libre Baskerville', serif" font-size="10px" fill="var(--text-muted)" text-anchor="end">PAGE 1 OF 1</text>
   </g>
 
 
