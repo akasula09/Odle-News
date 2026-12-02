@@ -12,9 +12,6 @@
         background: #f4f1ea;
       }
 
-      .bg { fill: #f4f1ea; }
-      .header-bg { fill: url(#sunsetGrad); }
-      
       .card-base { fill: #ffffff; filter: drop-shadow(0px 8px 20px rgba(43, 43, 69, 0.07)); transition: height 0.25s ease; }
       
       .title { font-family: 'Outfit', sans-serif; font-weight: 800; fill: #ffffff; font-size: 38px; letter-spacing: -0.5px; }
@@ -31,10 +28,10 @@
       .poll-opt rect { transition: all 0.2s; fill: #f8f8fc; stroke: #e2e2ee; stroke-width: 1.5; }
       .poll-opt:hover rect { fill: #fff1eb !important; stroke: #ff6b35; }
 
-      /* Dropdown Interactive Area */
-      .dropdown-hitbox { cursor: pointer; fill: transparent; }
-      .dropdown-btn-bg { fill: #2b2b45; transition: 0.2s; pointer-events: none; }
-      .dropdown-hitbox:hover ~ .dropdown-btn-bg { fill: #ff6b35; }
+      /* Dropdown Button */
+      .dropdown-btn { cursor: pointer; }
+      .dropdown-btn rect { fill: #2b2b45; transition: 0.2s; }
+      .dropdown-btn:hover rect { fill: #ff6b35; }
 
       /* Collapsible Content */
       .collapse-box {
@@ -57,11 +54,11 @@
     </linearGradient>
   </defs>
 
-  <rect class="bg" width="1200" height="950" />
+  <rect width="1200" height="950" fill="#f4f1ea" />
 
   <!-- HEADER -->
   <g>
-    <rect class="header-bg" width="1200" height="150" />
+    <rect fill="url(#sunsetGrad)" width="1200" height="150" />
     <text x="600" y="55" text-anchor="middle" class="title">⚡ The Odle Chronicle</text>
     <text x="600" y="85" text-anchor="middle" class="subtitle">Aarav Kasula's 6th Grade News • Reporting Live from 1st Period Mr. Scott</text>
     
@@ -84,14 +81,13 @@
         
         <g transform="translate(20, 25)">
           <text class="card-title" y="0">🚨 Ishaan's 3-Month India Wedding Flex &amp; Outlook Warfare</text>
-          <text class="card-text" y="22">Click anywhere on the card or arrow to read the leaked email.</text>
+          <text class="card-text" y="22">Click the button on the right to read the leaked email.</text>
         </g>
 
-        <!-- Dropdown Trigger Button & Hitbox -->
-        <g transform="translate(625, 25)" onclick="toggleStory(1)">
-          <rect class="dropdown-btn-bg" width="45" height="32" rx="6" />
+        <!-- Dropdown Trigger Button -->
+        <g id="trigger-1" class="dropdown-btn" transform="translate(625, 25)">
+          <rect width="45" height="32" rx="6" />
           <text id="btn-1" x="22.5" y="21" fill="#fff" font-family="Outfit" font-size="14" font-weight="bold" text-anchor="middle">▼</text>
-          <rect class="dropdown-hitbox" x="-625" y="-25" width="700" height="95" />
         </g>
 
         <!-- Dropdown Box -->
@@ -115,13 +111,12 @@
         
         <g transform="translate(20, 25)">
           <text class="card-title" y="0">🧪 Mr. Scott's Anti-Stimulation OneNote Experiment</text>
-          <text class="card-text" y="22">Click to reveal why 1st period science involves doing literally nothing.</text>
+          <text class="card-text" y="22">Click the button to reveal why 1st period involves doing nothing.</text>
         </g>
 
-        <g transform="translate(625, 25)" onclick="toggleStory(2)">
-          <rect class="dropdown-btn-bg" width="45" height="32" rx="6" />
+        <g id="trigger-2" class="dropdown-btn" transform="translate(625, 25)">
+          <rect width="45" height="32" rx="6" />
           <text id="btn-2" x="22.5" y="21" fill="#fff" font-family="Outfit" font-size="14" font-weight="bold" text-anchor="middle">▼</text>
-          <rect class="dropdown-hitbox" x="-625" y="-25" width="700" height="95" />
         </g>
 
         <g id="box-2" class="collapse-box" transform="translate(20, 70)">
@@ -143,13 +138,12 @@
         
         <g transform="translate(20, 25)">
           <text class="card-title" y="0">📚 The 4.1 Unweighted GPA Matrix Glitch</text>
-          <text class="card-text" y="22">Click to see how 20 students broke academic physics.</text>
+          <text class="card-text" y="22">Click the button to see how 20 students broke physics.</text>
         </g>
 
-        <g transform="translate(625, 25)" onclick="toggleStory(3)">
-          <rect class="dropdown-btn-bg" width="45" height="32" rx="6" />
+        <g id="trigger-3" class="dropdown-btn" transform="translate(625, 25)">
+          <rect width="45" height="32" rx="6" />
           <text id="btn-3" x="22.5" y="21" fill="#fff" font-family="Outfit" font-size="14" font-weight="bold" text-anchor="middle">▼</text>
-          <rect class="dropdown-hitbox" x="-625" y="-25" width="700" height="95" />
         </g>
 
         <g id="box-3" class="collapse-box" transform="translate(20, 70)">
@@ -177,30 +171,10 @@
           <text class="card-text" y="18" font-weight="bold">What is Ishaan doing in India?</text>
           
           <g transform="translate(0, 30)">
-            <g class="poll-opt" onclick="vote(0)">
-              <rect width="330" height="34" rx="6" />
-              <text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">🛕 Attending a 72-hr wedding</text>
-              <text id="res0" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
-            </g>
-            
-            <g class="poll-opt" transform="translate(0, 39)" onclick="vote(1)">
-              <rect width="330" height="34" rx="6" />
-              <text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">💻 Crafting Outlook taunts</text>
-              <text id="res1" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
-            </g>
-
-            <g class="poll-opt" transform="translate(0, 78)" onclick="vote(2)">
-              <rect width="330" height="34" rx="6" />
-              <text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">👑 Aura farming in Mumbai</text>
-              <text id="res2" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
-            </g>
-
-            <g class="poll-opt" transform="translate(0, 117)" onclick="vote(3)">
-              <rect width="330" height="34" rx="6" />
-              <text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">✨ All of the above</text>
-              <text id="res3" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text>
-            </g>
-
+            <g class="poll-opt" onclick="vote(0)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">🛕 Attending a 72-hr wedding</text><text id="res0" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
+            <g class="poll-opt" transform="translate(0, 39)" onclick="vote(1)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">💻 Crafting Outlook taunts</text><text id="res1" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
+            <g class="poll-opt" transform="translate(0, 78)" onclick="vote(2)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">👑 Aura farming in Mumbai</text><text id="res2" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
+            <g class="poll-opt" transform="translate(0, 117)" onclick="vote(3)"><rect width="330" height="34" rx="6" /><text x="12" y="22" font-family="Plus Jakarta Sans" font-size="12" fill="#33">✨ All of the above</text><text id="res3" x="315" y="22" font-family="Plus Jakarta Sans" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="end"></text></g>
             <text id="poll-prompt" x="0" y="170" font-family="Plus Jakarta Sans" font-size="11" fill="#888">Click any option to cast your vote!</text>
           </g>
         </g>
@@ -227,50 +201,54 @@
   <!-- FOOTER -->
   <g transform="translate(0, 870)">
     <rect fill="#1e1e2f" width="1200" height="80" />
-    <text x="600" y="45" class="footer-text">© 2026 Odle Middle School Chronicle • Fully responsive SVG web application with working JavaScript.</text>
+    <text x="600" y="45" class="footer-text">© 2026 Odle Middle School Chronicle • Self-contained SVG web app hosted on GitHub.</text>
   </g>
 
-  <!-- JAVASCRIPT LOGIC -->
+  <!-- NATIVE SVG EMBEDDED JAVASCRIPT -->
   <script type="text/javascript">
     <![CDATA[
-      let openStates = { 1: false, 2: false, 3: false };
+      document.addEventListener("DOMContentLoaded", function() {
+        let openStates = { 1: false, 2: false, 3: false };
 
-      function toggleStory(id) {
-        openStates[id] = !openStates[id];
-        
-        let box = document.getElementById('box-' + id);
-        let bg = document.getElementById('bg-' + id);
-        let btn = document.getElementById('btn-' + id);
+        document.getElementById('trigger-1').addEventListener('click', () => toggleStory(1));
+        document.getElementById('trigger-2').addEventListener('click', () => toggleStory(2));
+        document.getElementById('trigger-3').addEventListener('click', () => toggleStory(3));
 
-        if (openStates[id]) {
-          box.classList.add('show');
-          btn.textContent = "▲";
-          if(id === 1) bg.setAttribute('height', '215');
-          if(id === 2) bg.setAttribute('height', '185');
-          if(id === 3) bg.setAttribute('height', '175');
-        } else {
-          box.classList.remove('show');
-          btn.textContent = "▼";
-          bg.setAttribute('height', '95');
+        window.toggleStory = function(id) {
+          openStates[id] = !openStates[id];
+          let box = document.getElementById('box-' + id);
+          let bg = document.getElementById('bg-' + id);
+          let btn = document.getElementById('btn-' + id);
+
+          if (openStates[id]) {
+            box.classList.add('show');
+            btn.textContent = "▲";
+            if(id === 1) bg.setAttribute('height', '215');
+            if(id === 2) bg.setAttribute('height', '185');
+            if(id === 3) bg.setAttribute('height', '175');
+          } else {
+            box.classList.remove('show');
+            btn.textContent = "▼";
+            bg.setAttribute('height', '95');
+          }
+
+          updateCardPositions();
         }
 
-        updateCardPositions();
-      }
+        function updateCardPositions() {
+          let h1 = parseInt(document.getElementById('bg-1').getAttribute('height'));
+          let h2 = parseInt(document.getElementById('bg-2').getAttribute('height'));
+          
+          let pos2 = h1 + 20;
+          document.getElementById('wrapper-2').setAttribute('transform', 'translate(0, ' + pos2 + ')');
 
-      function updateCardPositions() {
-        let h1 = parseInt(document.getElementById('bg-1').getAttribute('height'));
-        let h2 = parseInt(document.getElementById('bg-2').getAttribute('height'));
-        
-        let pos2 = h1 + 20;
-        document.getElementById('wrapper-2').setAttribute('transform', 'translate(0, ' + pos2 + ')');
+          let pos3 = pos2 + h2 + 20;
+          document.getElementById('wrapper-3').setAttribute('transform', 'translate(0, ' + pos3 + ')');
+        }
+      });
 
-        let pos3 = pos2 + h2 + 20;
-        document.getElementById('wrapper-3').setAttribute('transform', 'translate(0, ' + pos3 + ')');
-      }
-
-      // Live Poll Logic
       let votes = [42, 95, 130, 280];
-      function vote(index) {
+      window.vote = function(index) {
         votes[index]++;
         let total = votes.reduce((a, b) => a + b, 0);
         
