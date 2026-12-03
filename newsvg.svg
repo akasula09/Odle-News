@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:html="http://www.w3.org/1999/xhtml" width="100%" height="100%" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMin meet">
+  <foreignObject x="0" y="0" width="1200" height="1600">
+    <html:div class="page">
+      <html:style>
+        * { box-sizing: border-box; }
+        html, body { margin: 0; min-height: 100%; }
+        body { font: 16px/1.6 'Segoe UI', system-ui, sans-serif; color: #2d2d3a; background: #f8f7fc; }
+        .page { min-height: 1600px; background: #f8f7fc; }
+        header { padding: 48px 20px 34px; text-align: center; color: white; background: linear-gradient(135deg,#2b2b45,#4a3f75,#ff6b35); border-bottom: 4px solid #ffbc42; }
+        h1 { margin: 0; font-size: 42px; letter-spacing: 1px; }
+        header p { margin: 8px 0 0; font-size: 20px; }
+        .owner, .date { display: inline-block; margin: 16px 3px 0; padding: 5px 16px; border-radius: 30px; font-size: 14px; }
+        .owner { background: #0004; border: 1px solid #ffffff55; }
+        .date { color: #333; background: #ffbc42; font-weight: bold; }
+        .layout { max-width: 1100px; margin: 38px auto; padding: 0 24px; display: grid; grid-template-columns: 2fr 1fr; gap: 30px; }
+        .card { margin-bottom: 28px; padding: 28px; background: white; border-top: 5px solid #ff6b35; border-radius: 16px; box-shadow: 0 8px 30px #2b2b4510; }
+        .breaking { border-top-color: #e63946; background: linear-gradient(#fffcfc,white); }
+        h2 { margin: 0 0 12px; color: #2b2b45; font-size: 24px; }
+        p { margin: 10px 0; }
+        .quote { margin: 20px 0; padding: 16px; border-left: 4px solid #ff6b35; border-radius: 0 8px 8px 0; background: #fff9f5; font-style: italic; }
+        details { margin-top: 16px; padding: 16px 20px; background: #f4f3fa; border: 2px dashed #dcd8ec; border-radius: 10px; }
+        summary { color: #2b2b45; font-weight: bold; cursor: pointer; }
+        .option { margin: 10px 0; padding: 12px 14px; background: #f4f3fa; border-radius: 10px; }
+        .vote { width: 100%; padding: 12px; color: white; background: linear-gradient(135deg,#ff6b35,#ff8e53); border: 0; border-radius: 10px; font-size: 16px; font-weight: bold; }
+        footer { margin-top: 48px; padding: 35px 20px; text-align: center; color: white; background: #2b2b45; font-size: 14px; }
+        footer p { margin: 4px; }
+        @media (max-width: 760px) { .layout { grid-template-columns: 1fr; margin-top: 24px; } h1 { font-size: 32px; } }
+      </html:style>
+      <html:header>
+        <html:h1>⚡ The Odle Chronicle</html:h1>
+        <html:p>Unbiased, wildly exaggerated, and legendary student journalism.</html:p>
+        <html:div><html:span class="owner">👑 Owner &amp; Editor-in-Chief: <html:strong>Aarav Kasula</html:strong></html:span>
+        <html:span class="date">📅 Last Updated Wednesday, December 2nd 2026</html:span></html:div>
+      </html:header>
+      <html:div class="layout">
+        <html:main>
+          <html:article class="card breaking">
+            <html:h2>Orchestra CONCERT</html:h2>
+            <html:p><html:strong>BELLEVUE —</html:strong> The Odle Middle School Philharmonia and Debut Orchestra Concert shall happen on 12/2/2026. Results of the concert shall be released on Odle News.</html:p>
+            <html:p>The concert is expected to be decent, with Debut doing below average on their rehearsal, but they have practiced. Philharmonia, however, shall undoubtedly perform incredibly.</html:p>
+          </html:article>
+          <html:article class="card">
+            <html:h2>📚 The 4.1 Unweighted GPA Mystery Baffles Odle Math Wizards</html:h2>
+            <html:p>In a discovery that has completely broken the laws of academic physics, math department records show that exactly <html:strong>20 students</html:strong> have achieved a 4.1 unweighted GPA.</html:p>
+            <html:p>On a traditional 4.0 scale, educators are baffled. “We don't even know how this is mathematically possible without curving P.E. or somehow getting extra credit for breathing.”</html:p>
+            <html:div class="quote">“I didn't even study for my history test, I just stared intensely at the paper and a 4.1 magically appeared on my report card.” — Anonymous Odle 8th Grader</html:div>
+            <html:details><html:summary>🕵️‍♂️ Click to read classified faculty file (Secret Scoop)</html:summary><html:p>According to leaked documents from the faculty lounge, teachers are considering offering extra credit if students can successfully explain why school grades defy the laws of mathematics.</html:p></html:details>
+          </html:article>
+          <html:article class="card">
+            <html:h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</html:h2>
+            <html:p>Science classrooms across Odle are chaotic ecosystems, but Room 204 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher, keeps the classroom calm.</html:p>
+            <html:p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School Bus as they work on their fun, engaging OneNote lessons.</html:p>
+          </html:article>
+        </html:main>
+        <html:aside>
+          <html:section class="card">
+            <html:h2>📊 Odle Live Poll (2026)</html:h2>
+            <html:p><html:strong>Where is Ishaan actually right now?</html:strong></html:p>
+            <html:div class="option">◯ Speedrunning video games</html:div><html:div class="option">◯ Stuck in Seattle traffic</html:div><html:div class="option">◯ Eating infinite dim sum</html:div><html:div class="option">◯ All of the above</html:div>
+            <html:button class="vote" type="button">Vote!</html:button>
+          </html:section>
+          <html:section class="card"><html:h2>📢 Lunch Menu Watch</html:h2><html:p><html:strong>Today's Special:</html:strong> Super Garlic Bread™ (vegetarian) and Marinara Sauce.</html:p><html:p><html:em>Survival Rate:</html:em> 90%.</html:p></html:section>
+          <html:section class="card"><html:h2>🏆 Weather Report</html:h2><html:p><html:strong>Bellevue, WA:</html:strong> 52°F and classic 2026 drizzle. Perfect weather to stay inside and pretend you did your science homework.</html:p></html:section>
+        </html:aside>
+      </html:div>
+      <html:footer><html:p>© 2026 Odle Middle School Chronicle.</html:p><html:p>Owned, curated, and legally protected by <html:strong>Aarav Kasula</html:strong>.</html:p></html:footer>
+    </html:div>
+  </foreignObject>
+</svg>
