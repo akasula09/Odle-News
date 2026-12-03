@@ -1,184 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:html="http://www.w3.org/1999/xhtml" width="100%" height="100%" viewBox="0 0 1200 1900" preserveAspectRatio="xMidyMin meet" role="img" aria-labelledby="page-title">
-  <title id="page-title">The Odle Chronicle — student news</title>
-  <foreignObject x="0" y="0" width="1200" height="1900">
-    <html:div class="page">
-      <html:style><![CDATA[
-        * { box-sizing: border-box; }
-        html, body { margin: 0; min-height: 100%; }
-        body { font: 16px/1.6 'Segoe UI', system-ui, sans-serif; color: #2d2d3a; background: #f8f7fc; }
-        .page { min-height: 100vh; background: #f8f7fc; }
-        header { padding: clamp(30px, 5vw, 58px) 20px 34px; text-align: center; color: white; background: linear-gradient(135deg,#2b2b45,#4a3f75,#ff6b35); border-bottom: 4px solid #ffbc42; }
-        h1 { margin: 0; font-size: clamp(30px, 5vw, 48px); line-height: 1.15; letter-spacing: 1px; }
-        header p { margin: 10px 0 0; font-size: clamp(16px, 2.4vw, 20px); }
-        .owner, .date { display: inline-block; margin: 16px 3px 0; padding: 5px 16px; border-radius: 30px; font-size: 14px; }
-        .owner { background: #0004; border: 1px solid #ffffff55; }
-        .date { color: #333; background: #ffbc42; font-weight: bold; }
-        .layout { width: min(1100px, 100%); margin: 34px auto; padding: 0 24px; display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 28px; align-items: start; }
-        main, aside { min-width: 0; }
-        .card { margin-bottom: 24px; padding: clamp(20px, 3vw, 28px); background: white; border-top: 5px solid #ff6b35; border-radius: 16px; box-shadow: 0 8px 30px #2b2b4510; }
-        .breaking { border-top-color: #e63946; background: linear-gradient(#fffcfc,white); }
-        h2 { margin: 0 0 12px; color: #2b2b45; font-size: clamp(20px, 2.5vw, 24px); line-height: 1.35; }
-        p { margin: 10px 0; }
-        .quote { margin: 20px 0; padding: 16px; border-left: 4px solid #ff6b35; border-radius: 0 8px 8px 0; background: #fff9f5; font-style: italic; }
-        details { margin-top: 16px; padding: 16px 20px; background: #f4f3fa; border: 2px dashed #dcd8ec; border-radius: 10px; }
-        details[open] { background: #fbfaff; }
-        summary { color: #2b2b45; font-weight: bold; cursor: pointer; }
-        summary:focus-visible, button:focus-visible, input:focus-visible + label { outline: 3px solid #ffbc42; outline-offset: 3px; }
-        .poll-option { display: flex; align-items: flex-start; gap: 10px; margin: 10px 0; padding: 11px 13px; background: #f4f3fa; border-radius: 10px; cursor: pointer; }
-        .poll-option input { margin-top: 5px; accent-color: #ff6b35; }
-        .vote { width: 100%; margin-top: 8px; padding: 12px; color: white; background: linear-gradient(135deg,#ff6b35,#ff8e53); border: 0; border-radius: 10px; font-size: 16px; font-weight: bold; cursor: pointer; transition: transform .15s, filter .15s; }
-        .vote:hover { filter: brightness(.95); transform: translateY(-1px); }
-        .vote:disabled { cursor: default; opacity: .7; transform: none; }
-        .poll-results { margin-top: 14px; }
-        .result-row { margin: 12px 0; font-size: 14px; }
-        .result-label { display: flex; justify-content: space-between; gap: 10px; }
-        .bar { height: 9px; margin-top: 5px; overflow: hidden; background: #e9e6f2; border-radius: 10px; }
-        .bar span { display: block; height: 100%; width: 0; background: linear-gradient(90deg,#ff6b35,#ffbc42); border-radius: inherit; transition: width .35s ease; }
-        .poll-status { min-height: 1.6em; color: #4a3f75; font-size: 14px; }
-        footer { margin-top: 40px; padding: 30px 20px; text-align: center; color: white; background: #2b2b45; font-size: 14px; }
-        footer p { margin: 4px; }
-        @media (max-width: 760px) {
-          .layout { grid-template-columns: minmax(0, 1fr); width: min(640px, 100%); margin-top: 22px; padding: 0 16px; gap: 0; }
-          aside { display: contents; }
-          .card { margin-bottom: 18px; }
-          .owner, .date { max-width: 100%; }
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100vw" height="100vh" role="img" aria-labelledby="title description">
+  <title id="title">Open The Odle Chronicle</title>
+  <desc id="description">Click to open the embedded Odle Chronicle page in a new about:blank tab.</desc>
+  <rect width="1200" height="800" fill="#2b2b45" />
+  <g id="open" role="button" tabindex="0" aria-label="Click me to open The Odle Chronicle" style="cursor:pointer">
+    <rect x="350" y="315" width="500" height="170" rx="28" fill="#ff6b35" />
+    <text x="600" y="420" text-anchor="middle" dominant-baseline="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="64" font-weight="700">Click me</text>
+  </g>
+  <script><![CDATA[
+    (() => {
+      const page = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Odle Middle School Chronicle | 2026 Edition</title>
+<style>
+:root{--sunset-orange:#ff6b35;--sunset-glow:rgba(255,107,53,.2);--deep-purple:#2b2b45;--soft-bg:#f8f7fc;--card-bg:#fff;--text-main:#2d2d3a;--accent-yellow:#ffbc42;--accent-green:#2ec4b6}
+*{box-sizing:border-box}body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--soft-bg);color:var(--text-main);margin:0;line-height:1.6}
+header{background:linear-gradient(135deg,var(--deep-purple),#4a3f75,var(--sunset-orange));color:#fff;text-align:center;padding:3rem 1rem 2rem;box-shadow:0 6px 20px #0002;position:relative;overflow:hidden}
+header:after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent-yellow),var(--sunset-orange),var(--accent-green))}header h1{margin:0;font-size:clamp(2rem,5vw,3rem);letter-spacing:1px;text-shadow:0 2px 4px #0003}header p{margin:.5rem 0 0;font-size:1.15rem;opacity:.95}
+.owner-banner,.date-badge{display:inline-block;margin:.8rem 5px 0;padding:.3rem 1rem;border-radius:50px;font-size:.85rem}.owner-banner{background:#0004;border:1px solid #ffffff33}.date-badge{background:var(--accent-yellow);color:#333;border-radius:20px;font-weight:bold}
+.container{max-width:1100px;margin:2.5rem auto;padding:0 1.5rem}.grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem}@media(max-width:768px){.grid{grid-template-columns:1fr}.container{margin:1.5rem auto;padding:0 1rem}}
+.card{background:var(--card-bg);border-radius:16px;padding:2rem;margin-bottom:2rem;box-shadow:0 8px 30px #2b2b450f;border-top:5px solid var(--sunset-orange);transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 35px #2b2b451a}.card h2{margin-top:0;color:var(--deep-purple);font-size:1.5rem}.breaking{border-top-color:#e63946;background:linear-gradient(180deg,#fffcfc,#fff)}
+.poll-options label{display:flex;align-items:center;background:#f4f3fa;padding:.85rem 1rem;margin:.6rem 0;border-radius:10px;cursor:pointer;transition:all .2s;font-weight:500;border:2px solid transparent}.poll-options label:hover{background:var(--sunset-glow);border-color:var(--sunset-orange)}.poll-options input{margin-right:12px;accent-color:var(--sunset-orange);transform:scale(1.2)}.poll-btn{margin-top:1rem;width:100%;padding:.75rem;background:linear-gradient(135deg,var(--sunset-orange),#ff8e53);color:#fff;border:0;border-radius:10px;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 4px 12px #ff6b354d}
+details.secret-archive{background:#f4f3fa;border-radius:10px;padding:1rem 1.25rem;margin-top:1rem;border:2px dashed #dcd8ec}details.secret-archive[open]{background:#fff;border-color:var(--sunset-orange);border-style:solid}summary{font-weight:bold;color:var(--deep-purple);cursor:pointer;font-size:1.05rem}summary:hover{color:var(--sunset-orange)}.quote{font-style:italic;border-left:4px solid var(--sunset-orange);background:#fff9f5;padding:1rem;border-radius:0 8px 8px 0;margin:1.2rem 0;color:#444}
+footer{text-align:center;padding:2.5rem;background:var(--deep-purple);color:#fff;font-size:.9rem;margin-top:4rem}footer p{margin:.3rem 0;opacity:.9}
+</style>
+</head>
+<body>
+<header><h1>⚡ The Odle Chronicle</h1><p>Unbiased, wildly exaggerated, and legendary student journalism.</p><div><div class="owner-banner">👑 Owner &amp; Editor-in-Chief: <strong>Aarav Kasula</strong></div><div class="date-badge">📅 Last Updated Wednesday, December 2nd 2026</div></div></header>
+<div class="container"><div class="grid"><main>
+<div class="card breaking"><h2>Orchestra CONCERT</h2><p><strong>BELLEVUE —</strong> The Odle Middle School Philharmonia and Debut Orchestra Concert shall happen on 12/2/2026. Results of the concert shall be released on Odle News.</p><p>The concert is expected to be decent, with Debut doing below average on their rehearsal, but they have practiced. Philharmonia, however, shall undoubtedly perform incredibly.</p></div>
+<div class="card"><h2>📚 The 4.1 Unweighted GPA Mystery Baffles Odle Math Wizards</h2><p>In a discovery that has completely broken the laws of academic physics, math department records show that exactly <strong>20 students</strong> have achieved a 4.1 unweighted GPA.</p><p>On a traditional 4.0 scale, educators are baffled. <em>“We don't even know how this is mathematically possible without curving P.E. or somehow getting extra credit for breathing.”</em></p><div class="quote">“I didn't even study for my history test, I just stared intensely at the paper and a 4.1 magically appeared on my report card.” — Anonymous Odle 8th Grader</div><details class="secret-archive"><summary>🕵️‍♂️ Click to read classified faculty file (Secret Scoop)</summary><p style="margin-top:1rem">According to leaked documents from the faculty lounge, teachers are considering offering extra credit if students can successfully explain why school math works this way.</p></details></div>
+<div class="card"><h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</h2><p>Science classrooms across Odle are chaotic ecosystems, but Room 204 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher, keeps the classroom calm.</p><p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School as they work on their fun, engaging OneNote lessons.</p></div>
+</main><aside>
+<div class="card"><h2>📊 Odle Live Poll (2026)</h2><p><strong>Where is Ishaan actually right now?</strong></p><form class="poll-options" id="pollForm"><label><input type="radio" name="poll" value="1" required> Speedrunning video games</label><label><input type="radio" name="poll" value="2"> Stuck in Seattle traffic</label><label><input type="radio" name="poll" value="3"> Eating infinite dim sum</label><label><input type="radio" name="poll" value="4"> All of the above</label><button type="submit" class="poll-btn" id="pollBtn">Vote!</button></form><p id="pollResult" style="text-align:center;font-weight:bold;color:var(--sunset-orange);margin-top:1rem;display:none"></p></div>
+<div class="card"><h2>📢 Lunch Menu Watch</h2><p><strong>Today's Special:</strong> Super Garlic Bread™ (vegetarian) and Marinara Sauce.</p><p><em>Survival Rate:</em> 90%.</p></div><div class="card"><h2>🏆 Weather Report</h2><p><strong>Bellevue, WA:</strong> 52°F and classic 2026 drizzle. Perfect weather to stay inside and pretend you did your science homework.</p></div>
+</aside></div></div><footer><p>&copy; 2026 Odle Middle School Chronicle.</p><p>Owned, curated, and legally protected by <strong>Aarav Kasula</strong>.</p></footer>
+<script>const pollForm=document.getElementById('pollForm'),pollBtn=document.getElementById('pollBtn'),pollResult=document.getElementById('pollResult');pollForm.addEventListener('submit',e=>{e.preventDefault();pollForm.querySelectorAll('input[type="radio"]').forEach(r=>r.disabled=true);pollBtn.style.display='none';pollResult.style.display='block';pollResult.textContent='🎉 Vote recorded! Thanks for making your voice heard, chief.'})<\/script>
+</body></html>`;
+
+      function openChronicle() {
+        const tab = window.open('about:blank', '_blank');
+        if (!tab) {
+          window.alert('Please allow pop-ups, then click again.');
+          return;
         }
-        @media (max-width: 420px) {
-          header { padding-left: 14px; padding-right: 14px; }
-          .layout { padding: 0 12px; }
-          .owner, .date { font-size: 12px; }
-          details { padding: 14px; }
+        tab.document.open();
+        tab.document.write(page);
+        tab.document.close();
+      }
+
+      const opener = document.getElementById('open');
+      opener.addEventListener('click', openChronicle);
+      opener.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openChronicle();
         }
-      ]]></html:style>
-      <html:header>
-        <html:h1>⚡ The Odle Chronicle</html:h1>
-        <html:p>Unbiased, wildly exaggerated, and legendary student journalism.</html:p>
-        <html:div><html:span class="owner">👑 Owner &amp; Editor-in-Chief: <html:strong>Aarav Kasula</html:strong></html:span>
-        <html:span class="date">📅 Last Updated Wednesday, December 2nd 2026</html:span></html:div>
-      </html:header>
-      <html:div class="layout">
-        <html:main>
-          <html:article class="card breaking">
-            <html:h2>🎻 Orchestra CONCERT</html:h2>
-            <html:p><html:strong>BELLEVUE —</html:strong> The Odle Middle School Philharmonia and Debut Orchestra Concert shall happen on 12/2/2026. Results of the concert shall be released on the morning announcements.</html:p>
-            <html:p>The concert is expected to be decent, with Debut doing below average on their rehearsal, but they have practiced. Philharmonia, however, shall undoubtedly perform incredibly.</html:p>
-            <html:details><html:summary>🎼 Open the concert preview</html:summary><html:p>Bring your best listening ears, support every performer, and keep an eye out for the post-concert recap. Break a bow, musicians!</html:p></html:details>
-          </html:article>
-          <html:article class="card">
-            <html:h2>📚 The 4.1 Unweighted GPA Mystery Baffles Odle Math Wizards</html:h2>
-            <html:p>In a discovery that has completely broken the laws of academic physics, math department records show that exactly <html:strong>20 students</html:strong> have achieved a 4.1 unweighted GPA.</html:p>
-            <html:p>On a traditional 4.0 scale, educators are baffled. “We don't even know how this is mathematically possible without curving P.E. or somehow getting extra credit for breathing.”</html:p>
-            <html:div class="quote">“I didn't even study for my history test, I just stared intensely at the paper and a 4.1 magically appeared on my report card.” — Anonymous Odle 8th Grader</html:div>
-            <html:details><html:summary>🕵️‍♂️ Click to read classified faculty file (Secret Scoop)</html:summary><html:p>According to leaked documents from the faculty lounge, the mystery remains unsolved. The Chronicle's highly scientific investigation points to either bonus points, a calculator glitch, or a very convincing decimal point. The newsroom will update this story if the math checks out.</html:p></html:details>
-          </html:article>
-          <html:article class="card">
-            <html:h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</html:h2>
-            <html:p>Science classrooms across Odle are chaotic ecosystems, but Room 204 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher, continues to keep his cool.</html:p>
-            <html:p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School Bus as they work on their fun, engaging OneNote lessons.</html:p>
-            <html:details><html:summary>🔎 Expand the reporter's notebook</html:summary><html:p>Field observations recorded a calm classroom, curious questions, and at least one student wondering whether the Magic School Bus could make it to the staff room. More highly rigorous research is pending.</html:p></html:details>
-          </html:article>
-        </html:main>
-        <html:aside>
-          <html:section class="card" aria-labelledby="poll-title">
-            <html:h2 id="poll-title">📊 Odle Live Poll (2026)</html:h2>
-            <html:p><html:strong>Where is Ishaan actually right now?</html:strong></html:p>
-            <html:form id="poll-form">
-              <html:label class="poll-option"><html:input type="radio" name="vote" value="games"/><html:span>🎮 Speedrunning video games</html:span></html:label>
-              <html:label class="poll-option"><html:input type="radio" name="vote" value="traffic"/><html:span>🚗 Stuck in Seattle traffic</html:span></html:label>
-              <html:label class="poll-option"><html:input type="radio" name="vote" value="dim-sum"/><html:span>🥟 Eating infinite dim sum</html:span></html:label>
-              <html:label class="poll-option"><html:input type="radio" name="vote" value="mystery"/><html:span>🛸 Secret fourth option</html:span></html:label>
-              <html:button class="vote" id="vote-button" type="submit">Cast your vote</html:button>
-            </html:form>
-            <html:p class="poll-status" id="poll-status" aria-live="polite">Choose an option to see the results.</html:p>
-            <html:div class="poll-results" id="poll-results" aria-live="polite" hidden="hidden"></html:div>
-            <html:button class="vote" id="reset-vote" type="button" hidden="hidden">Change my vote</html:button>
-          </html:section>
-          <html:section class="card"><html:h2>📢 Lunch Menu Watch</html:h2><html:p><html:strong>Today's Special:</html:strong> Super Garlic Bread™ (vegetarian) and Marinara Sauce.</html:p><html:details><html:summary>See the newsroom note</html:summary><html:p>Menu details are subject to change. Check the school menu for the official lineup.</html:p></html:details></html:section>
-          <html:section class="card"><html:h2>🏆 Weather Report</html:h2><html:p><html:strong>Bellevue, WA:</html:strong> 52°F and classic 2026 drizzle. Perfect weather to stay inside and pretend to study.</html:p></html:section>
-        </html:aside>
-      </html:div>
-      <html:footer><html:p>© 2026 Odle Middle School Chronicle.</html:p><html:p>Owned, curated, and legally protected by <html:strong>Aarav Kasula</html:strong>.</html:p></html:footer>
-      <html:script><![CDATA[
-        (() => {
-          const form = document.getElementById('poll-form');
-          const results = document.getElementById('poll-results');
-          const status = document.getElementById('poll-status');
-          const reset = document.getElementById('reset-vote');
-          const button = document.getElementById('vote-button');
-          const options = [
-            { id: 'games', label: '🎮 Speedrunning video games' },
-            { id: 'traffic', label: '🚗 Stuck in Seattle traffic' },
-            { id: 'dim-sum', label: '🥟 Eating infinite dim sum' },
-            { id: 'mystery', label: '🛸 Secret fourth option' }
-          ];
-          const storageKey = 'odle-chronicle-poll-v1';
-          let votes = [12, 8, 15, 5];
-          let saved = null;
-          try {
-            const stored = JSON.parse(localStorage.getItem(storageKey) || 'null');
-            if (stored && Array.isArray(stored.votes) && stored.votes.length === options.length && stored.votes.every(Number.isFinite)) {
-              votes = stored.votes;
-              saved = options.some(option => option.id === stored.choice) ? stored.choice : null;
-            }
-          } catch (_) { /* Poll still works when storage is unavailable. */ }
-
-          function drawResults() {
-            const total = votes.reduce((sum, count) => sum + count, 0);
-            results.innerHTML = '';
-            options.forEach((option, index) => {
-              const percent = total ? Math.round(votes[index] / total * 100) : 0;
-              const row = document.createElement('div');
-              row.className = 'result-row';
-              row.innerHTML = '<div class="result-label"><span></span><strong></strong></div><div class="bar" aria-hidden="true"><span></span></div>';
-              row.querySelector('.result-label span').textContent = option.label;
-              row.querySelector('.result-label strong').textContent = percent + '%';
-              row.querySelector('.bar span').style.width = percent + '%';
-              results.appendChild(row);
-            });
-            results.hidden = false;
-          }
-
-          function showSavedVote() {
-            if (!saved) return;
-            const choice = form.querySelector('input[value="' + saved + '"]');
-            if (choice) choice.checked = true;
-            form.querySelectorAll('input').forEach(input => { input.disabled = true; });
-            button.disabled = true;
-            button.textContent = 'Thanks for voting!';
-            reset.hidden = false;
-            status.textContent = 'Your vote is saved on this device. Current results:';
-            drawResults();
-          }
-
-          form.addEventListener('submit', event => {
-            event.preventDefault();
-            const choice = form.querySelector('input[name="vote"]:checked');
-            if (!choice) {
-              status.textContent = 'Please choose an option before voting.';
-              return;
-            }
-            votes[options.findIndex(option => option.id === choice.value)] += 1;
-            saved = choice.value;
-            try { localStorage.setItem(storageKey, JSON.stringify({ votes, choice: saved })); } catch (_) { /* Keep this vote for the current page. */ }
-            showSavedVote();
-          });
-
-          reset.addEventListener('click', () => {
-            if (saved) votes[options.findIndex(option => option.id === saved)] = Math.max(0, votes[options.findIndex(option => option.id === saved)] - 1);
-            saved = null;
-            try { localStorage.setItem(storageKey, JSON.stringify({ votes, choice: null })); } catch (_) { /* Reset the current page regardless. */ }
-            form.reset();
-            form.querySelectorAll('input').forEach(input => { input.disabled = false; });
-            button.disabled = false;
-            button.textContent = 'Cast your vote';
-            reset.hidden = true;
-            results.hidden = true;
-            status.textContent = 'Choose an option to see the results.';
-          });
-
-          showSavedVote();
-        })();
-      ]]></html:script>
-    </html:div>
-  </foreignObject>
+      });
+    })();
+  ]]></script>
 </svg>
