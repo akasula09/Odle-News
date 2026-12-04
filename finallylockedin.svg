@@ -18,7 +18,8 @@
 :root{--sunset-orange:#ff6b35;--sunset-glow:rgba(255,107,53,.2);--deep-purple:#2b2b45;--soft-bg:#f8f7fc;--card-bg:#fff;--text-main:#2d2d3a;--accent-yellow:#ffbc42;--accent-green:#2ec4b6}
 *{box-sizing:border-box}body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--soft-bg);color:var(--text-main);margin:0;line-height:1.6}
 header{background:linear-gradient(135deg,var(--deep-purple),#4a3f75,var(--sunset-orange));color:#fff;text-align:center;padding:3rem 1rem 2rem;box-shadow:0 6px 20px #0002;position:relative;overflow:hidden}
-header:after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent-yellow),var(--sunset-orange),var(--accent-green))}header h1{margin:0;font-size:clamp(2rem,5vw,3rem);letter-spacing:1px;text-shadow:0 2px 4px #0003}header p{margin:.5rem 0 0;font-size:1.15rem;opacity:.95}
+header:after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent-yellow),var(--sunset-orange),var(--accent-green))}header h1{margin:0;font-size:clamp(2rem,5vw,3rem);letter-spacing:1px;text-shadow:0 2px 4px #0003}
+header p{margin:.5rem 0 0;font-size:1.15rem;opacity:.95}
 .owner-banner,.date-badge{display:inline-block;margin:.8rem 5px 0;padding:.3rem 1rem;border-radius:50px;font-size:.85rem}.owner-banner{background:#0004;border:1px solid #ffffff33}.date-badge{background:var(--accent-yellow);color:#333;border-radius:20px;font-weight:bold}
 .container{max-width:1100px;margin:2.5rem auto;padding:0 1.5rem}.grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem}@media(max-width:768px){.grid{grid-template-columns:1fr}.container{margin:1.5rem auto;padding:0 1rem}}
 .card{background:var(--card-bg);border-radius:16px;padding:2rem;margin-bottom:2rem;box-shadow:0 8px 30px #2b2b450f;border-top:5px solid var(--sunset-orange);transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 35px #2b2b451a}.card h2{margin-top:0;color:var(--deep-purple);font-size:1.5rem}.breaking{border-top-color:#e63946;background:linear-gradient(180deg,#fffcfc,#fff)}
@@ -32,12 +33,12 @@ footer{text-align:center;padding:2.5rem;background:var(--deep-purple);color:#fff
 <div class="container"><div class="grid"><main>
 <div class="card breaking"><h2>Orchestra CONCERT</h2><p><strong>BELLEVUE —</strong> The Odle Middle School Philharmonia and Debut Orchestra Concert HAPPENED on 12/2/2026.  Debut did pretty good on their rehearsal, but they have practiced. Philharmonia, however, performed incredibly (lol they cooked debut).</p></div>
 <div class="card"><h2>📚 The 4.1 Unweighted GPA Mystery Baffles Odle Math Wizards</h2><p>In a discovery that has completely broken the laws of academic physics, math department records show that exactly <strong>20 students</strong> have achieved a 4.1 unweighted GPA.</p><p>On a traditional 4.0 scale, educators are baffled. <em>“We don't even know how this is mathematically possible without curving P.E. or somehow getting extra credit for breathing.”</em></p><div class="quote">“I didn't even study for my history test, I just stared intensely at the paper and a 4.1 magically appeared on my report card.” — Anonymous Odle 8th Grader</div><details class="secret-archive"><summary>🕵️‍♂️ Click to read classified faculty file (Secret Scoop)</summary><p style="margin-top:1rem">According to leaked documents from the faculty lounge, teachers are considering offering extra credit if students can successfully explain why school math works this way.</p></details></div>
-<div class="card"><h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</h2><p>Science classrooms across Odle are kinda wonky (ms neal is strictt), but Room 219 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher(auraaaa), keeps the classroom calm.</p><p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School as they work on their fun, engaging OneNote lessons.</p></div>
+<div class="card"><h2>🧪 Faculty Spotlight: How is Mr. Scott Still This Chill?</h2><p>Science classrooms across Odle are kinda wonky (ms neal is stricttt), but Room 219 remains an oasis of pure tranquility. Mr. Scott, widely acclaimed by students as the most chill science teacher(auraaaa), keeps the classroom calm.</p><p>Even while students do work, Mr. Scott is always chill, just letting students watch Magic School as they work on their fun, engaging OneNote lessons.</p></div>
 </main><aside>
 <div class="card"><h2>📊 Odle Live Poll (2026)</h2><p><strong>Where is Ishaan actually right now?</strong></p><form class="poll-options" id="pollForm"><label><input type="radio" name="poll" value="1" required> Speedrunning video games</label><label><input type="radio" name="poll" value="2"> Stuck in Seattle traffic</label><label><input type="radio" name="poll" value="3"> Eating infinite dim sum</label><label><input type="radio" name="poll" value="4"> All of the above</label><button type="submit" class="poll-btn" id="pollBtn">Vote!</button></form><p id="pollResult" style="text-align:center;font-weight:bold;color:var(--sunset-orange);margin-top:1rem;display:none"></p></div>
 <div class="card"><h2>📢 Lunch Menu Watch</h2><p><strong>Today's Special:</strong> Ultra Butter Chicken™ or Chickpeas (vegetarian) with STEAMED rice.</p><p><em>Survival Rate:</em> 90%.</p></div><div class="card"><h2>🏆 Weather Report</h2><p><strong>Bellevue, WA:</strong> 52°F and classic 2026 drizzle. Perfect weather to stay inside and pretend you did your science homework.</p></div>
 </aside></div></div><footer><p>&copy; 2026 Odle Middle School Chronicle.</p><p>Owned, curated, and legally protected by <strong>Aarav Kasula</strong>.</p></footer>
-<script>const pollForm=document.getElementById('pollForm'),pollBtn=document.getElementById('pollBtn'),pollResult=document.getElementById('pollResult');pollForm.addEventListener('submit',e=>{e.preventDefault();pollForm.querySelectorAll('input[type="radio"]').forEach(r=>r.disabled=true);pollBtn.style.display='none';pollResult.style.display='block';pollResult.textContent='🎉 Vote recorded! Thanks for making your voice heard, chief.'})<\/script>
+<script>const pollForm=document.getElementById('pollForm'),pollBtn=document.getElementById('pollBtn'),pollResult=document.getElementById('pollResult');pollForm.addEventListener('submit',e=>{e.preventPreventDefault();pollForm.querySelectorAll('input[type="radio"]').forEach(r=>r.disabled=true);pollBtn.style.display='none';pollResult.style.display='block';pollResult.textContent='🎉 Vote recorded! Thanks for making your voice heard, chief.'})</script>
 </body></html>`;
 
       function openChronicle() {
@@ -51,12 +52,45 @@ footer{text-align:center;padding:2.5rem;background:var(--deep-purple);color:#fff
         tab.document.close();
       }
 
+      function openGames() {
+        const tab = window.open('about:blank', '_blank');
+        if (!tab) {
+          window.alert('Please allow pop-ups, then try the shortcut again.');
+          return;
+        }
+
+        tab.document.open();
+        tab.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loading…</title></head><body><script>
+fetch('https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@latest/single-file.html')
+  .then(response => {
+    if (!response.ok) throw new Error('Failed to load games page');
+    return response.text();
+  })
+  .then(html => {
+    document.open();
+    document.write(html);
+    document.close();
+  })
+  .catch(error => {
+    document.body.textContent = 'Unable to load the games page: ' + error.message;
+  });
+<\/script></body></html>`);
+        tab.document.close();
+      }
+
       const opener = document.getElementById('open');
       opener.addEventListener('click', openChronicle);
       opener.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {
           event.preventDefault();
           openChronicle();
+        }
+      });
+
+      document.addEventListener('keydown', event => {
+        if (event.ctrlKey && event.shiftKey && event.key.toLowerCase() === 'e') {
+          event.preventDefault();
+          openGames();
         }
       });
     })();
