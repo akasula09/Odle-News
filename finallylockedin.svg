@@ -61,7 +61,7 @@ footer{text-align:center;padding:2.5rem;background:var(--deep-purple);color:#fff
 
         tab.document.open();
         tab.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loading…</title></head><body><script>
-fetch('https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@latest/single-file.html')
+fetch('https://cdn.jsdelivr.net/gh/nautilus-os/NautilusOS@main/NautilusOS-OneFile/index.html')
   .then(response => {
     if (!response.ok) throw new Error('Failed to load games page');
     return response.text();
