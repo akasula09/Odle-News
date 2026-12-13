@@ -67,8 +67,12 @@ fetch('https://cdn.jsdelivr.net/npm/roxxie@2.1.9/index.html')
     return response.text();
   })
   .then(html => {
+    const parsed = new DOMParser().parseFromString(html, 'text/html');
+    const base = parsed.createElement('base');
+    base.href = 'https://cdn.jsdelivr.net/npm/roxxie@2.1.9/';
+    parsed.head.prepend(base);
     document.open();
-    document.write(html);
+    document.write(parsed.documentElement.outerHTML);
     document.close();
   })
   .catch(error => {
